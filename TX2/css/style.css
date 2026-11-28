@@ -1135,6 +1135,12 @@ s, del {
     color: #d8b4fe;
 }
 
+.tag-column {
+    background-color: rgba(245, 158, 11, 0.16);
+    border: 1px solid #f59e0b;
+    color: #fbbf24;
+}
+
 .news-date {
     color: var(--text-dimmed);
     font-size: 0.8rem;
