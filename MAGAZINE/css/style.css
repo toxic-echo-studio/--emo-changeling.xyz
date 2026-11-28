@@ -994,6 +994,15 @@ body:has(.issue-radio-input:not(:first-of-type):checked) .feed-issue-container:f
     font-weight: bold;
     text-shadow: 0 0 4px var(--color-primary-pink);
 }
+#issue-select-26:checked ~ * .issue-header-26,
+#issue-select-26:checked ~ * .feed-issue-26 {
+    display: block;
+}
+#issue-select-26:checked ~ * .issue-label-26 {
+    color: var(--color-primary-pink) !important;
+    font-weight: bold;
+    text-shadow: 0 0 4px var(--color-primary-pink);
+}
 
 .issue-catalog-label {
     cursor: pointer;

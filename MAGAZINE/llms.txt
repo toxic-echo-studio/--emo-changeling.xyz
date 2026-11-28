@@ -1,11 +1,11 @@
 # The Reverse Emo Changeling
 
-> Independent, non-commercial bilingual social-artistic magazine and e-zine (PL/EN) published by Toxic Echo Studio. Registered periodical (SO w Krakowie I Ns Rej PR 3553). system_version: 1.11.0, last_updated: 2026-11-19.
+> Independent, non-commercial bilingual social-artistic magazine and e-zine (PL/EN) published by Toxic Echo Studio. Registered periodical (SO w Krakowie I Ns Rej PR 3553). system_version: 1.12.0, last_updated: 2026-11-28.
 
 ## Technical Overview
 - Brand: The Reverse Emo Changeling
-- system_version: 1.11.0
-- last_updated: 2026-11-19
+- system_version: 1.12.0
+- last_updated: 2026-11-28
 - Architecture: Static bilingual HTML5/CSS3 documents for Polish (/pl/) and English (/en/)
 - Scripts: None on editorial pages (pure HTML5/CSS3 navigation and layout)
 - Privacy: No cookies and no sessionStorage
@@ -39,9 +39,12 @@
 - AI Catalog: https://reverse.emo-changeling.xyz/.well-known/ai-catalog.json
 
 ## Archive Summary
-- Issues: 1/2026 through 25/2026 (39 Polish articles, 39 English articles)
+- Issues: 1/2026 through 25/2026 (42 Polish articles, 42 English articles)
 
 ## Articles (PL)
+- [Issue 26/2026] Artblock i wypalenie twórcze: dlaczego „złote rady” z neta rujnują ci pasję: https://reverse.emo-changeling.xyz/pl/26-2026/artblock-i-wypalenie-tworcze
+- [Issue 26/2026] Byłem dziwnym dzieckiem... Przeglądam „Zniszcz ten dziennik” po latach: https://reverse.emo-changeling.xyz/pl/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik
+- [Issue 26/2026] Czy można nie lubić TX2?: https://reverse.emo-changeling.xyz/pl/26-2026/czy-mozna-nie-lubic-tx2
 - [Issue 25/2026] Hellowen z Temu - Wszyscy chcą być „dziwni”, ale nikt nie ma odwagi. Jak konformizm zabija autentyczność: https://reverse.emo-changeling.xyz/pl/25-2026/hellowen-z-temu
 - [Issue 25/2026] Mój dom to skład dziwnych artefaktów - O traumie okradanych zabawek, neuroatypowości i goblin mode: https://reverse.emo-changeling.xyz/pl/25-2026/moj-dom-to-sklad-dziwnych-artefaktow
 - [Issue 24/2026] „Jesteśmy prasą?!” - Jak emo kid został reporterem, a The Reverse Emo Changeling czasopismem: https://reverse.emo-changeling.xyz/pl/24-2026/jestesmy-prasa-jak-emo-kid
@@ -83,10 +86,13 @@
 - [Issue 1/2026] Od Agresji do Neonu, czyli Jak Cyfrowy Plastik Ocalił Punkową Duszę: https://reverse.emo-changeling.xyz/pl/1-2026/historia-emo-scene-w-5-minut
 
 ## Articles (EN)
+- [Issue 26/2026] Art Block & Creative Burnout: Why Internet "Pro Tips" Are Ruining Your Passion: https://reverse.emo-changeling.xyz/en/26-2026/artblock-i-wypalenie-tworcze
+- [Issue 26/2026] I Was a Weird Kid... Going Through My Old "Wreck This Journal" Years Later: https://reverse.emo-changeling.xyz/en/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik
+- [Issue 26/2026] Can You Dislike TX2?: https://reverse.emo-changeling.xyz/en/26-2026/czy-mozna-nie-lubic-tx2
 - [Issue 25/2026] Temu Halloween - Everyone Wants to Be "Weird," but Nobody Has the Guts. How Conformity Kills Authenticity: https://reverse.emo-changeling.xyz/en/25-2026/hellowen-z-temu
 - [Issue 25/2026] My Home Is Basically the Infydel Stash - On Stolen Toy Trauma, Neurodivergence, and Goblin Mode: https://reverse.emo-changeling.xyz/en/25-2026/my-house-is-a-storage-of-weird-artifacts
 - [Issue 24/2026] Nobody Draws TX2 as Pigeons? Or How Capitalism Ruined the Internet: https://reverse.emo-changeling.xyz/en/24-2026/nobody-draws-tx2-as-pigeons
-- [Issue 24/2026] "We Are the Press?!" - How an Emo Kid Became a Reporter, and The Reverse Emo Changeling Became an Official Magazine: https://reverse.emo-changeling.xyz/en/24-2026/we-are-the-press-how-an-emo-kid
+- [Issue 24/2026] "We Are the Press?!" - How an Emo Kid Became a Reporter and TREC Became an Official Magazine: https://reverse.emo-changeling.xyz/en/24-2026/we-are-the-press-how-an-emo-kid
 - [Issue 23/2026] Concrete, Rust, and Open Tunings: When Melancholy Stops Being a Commodity: https://reverse.emo-changeling.xyz/en/23-2026/beton-rdza-i-otwarte-stroje
 - [Issue 23/2026] Why Do We Even Still Need Pride Marches? (And How Capitalism & Politics Ruin Them) | Kraków Pride: https://reverse.emo-changeling.xyz/en/23-2026/po-co-nam-jeszcze-marsze-rownosci
 - [Issue 22/2026] "Why Do You Dress Like That?" - On Dysmorphia, Subcultures, and Taking Control of Who You Are: https://reverse.emo-changeling.xyz/en/22-2026/czemu-tak-sie-ubierasz

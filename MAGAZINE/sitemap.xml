@@ -3,35 +3,35 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://reverse.emo-changeling.xyz/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/"/>
   </url>
   <url>
     <loc>https://reverse.emo-changeling.xyz/pl/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/"/>
   </url>
   <url>
     <loc>https://reverse.emo-changeling.xyz/en/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/"/>
   </url>
   <url>
     <loc>https://reverse.emo-changeling.xyz/pl/archive</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/archive"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/archive"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/archive"/>
   </url>
   <url>
     <loc>https://reverse.emo-changeling.xyz/en/archive</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/archive"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/archive"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/archive"/>
@@ -77,6 +77,48 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/legal"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/legal"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/legal"/>
+  </url>
+  <url>
+    <loc>https://reverse.emo-changeling.xyz/pl/26-2026/artblock-i-wypalenie-tworcze</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/26-2026/artblock-i-wypalenie-tworcze"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/26-2026/artblock-i-wypalenie-tworcze"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/26-2026/artblock-i-wypalenie-tworcze"/>
+  </url>
+  <url>
+    <loc>https://reverse.emo-changeling.xyz/pl/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik"/>
+  </url>
+  <url>
+    <loc>https://reverse.emo-changeling.xyz/pl/26-2026/czy-mozna-nie-lubic-tx2</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/26-2026/czy-mozna-nie-lubic-tx2"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/26-2026/czy-mozna-nie-lubic-tx2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/26-2026/czy-mozna-nie-lubic-tx2"/>
+  </url>
+  <url>
+    <loc>https://reverse.emo-changeling.xyz/en/26-2026/artblock-i-wypalenie-tworcze</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/26-2026/artblock-i-wypalenie-tworcze"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/26-2026/artblock-i-wypalenie-tworcze"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/26-2026/artblock-i-wypalenie-tworcze"/>
+  </url>
+  <url>
+    <loc>https://reverse.emo-changeling.xyz/en/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik"/>
+  </url>
+  <url>
+    <loc>https://reverse.emo-changeling.xyz/en/26-2026/czy-mozna-nie-lubic-tx2</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/26-2026/czy-mozna-nie-lubic-tx2"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/26-2026/czy-mozna-nie-lubic-tx2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/26-2026/czy-mozna-nie-lubic-tx2"/>
   </url>
   <url>
     <loc>https://reverse.emo-changeling.xyz/pl/25-2026/hellowen-z-temu</loc>

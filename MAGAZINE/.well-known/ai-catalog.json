@@ -1,8 +1,8 @@
 {
   "name": "The Reverse Emo Changeling",
   "description": "Independent bilingual social-artistic magazine and e-zine (PL/EN) published by Toxic Echo Studio.",
-  "version": "1.11.0",
-  "lastUpdated": "2026-11-19",
+  "version": "1.12.0",
+  "lastUpdated": "2026-11-28",
   "url": "https://reverse.emo-changeling.xyz/",
   "languages": [
     "pl",
@@ -38,7 +38,7 @@
       "pl_url": "https://reverse.emo-changeling.xyz/",
       "en_title": "The Reverse Emo Changeling | Language Selection (PL/EN)",
       "pl_title": "The Reverse Emo Changeling | Wybór wydania (PL/EN)",
-      "lastModified": "2026-11-19"
+      "lastModified": "2026-11-28"
     },
     {
       "key": "portal",
@@ -46,7 +46,7 @@
       "en_url": "https://reverse.emo-changeling.xyz/en/",
       "pl_title": "The Reverse Emo Changeling - Wydanie Polskie (PL)",
       "en_title": "The Reverse Emo Changeling - English Edition (EN)",
-      "lastModified": "2026-11-19"
+      "lastModified": "2026-11-28"
     },
     {
       "key": "archive",
@@ -54,7 +54,7 @@
       "en_url": "https://reverse.emo-changeling.xyz/en/archive",
       "pl_title": "Archiwum - The Reverse Emo Changeling",
       "en_title": "Archive - The Reverse Emo Changeling",
-      "lastModified": "2026-11-19"
+      "lastModified": "2026-11-28"
     },
     {
       "key": "team",
@@ -62,7 +62,7 @@
       "en_url": "https://reverse.emo-changeling.xyz/en/team",
       "pl_title": "Zespół Redakcyjny - The Reverse Emo Changeling",
       "en_title": "Editorial Team - The Reverse Emo Changeling",
-      "lastModified": "2026-11-19"
+      "lastModified": "2026-11-28"
     },
     {
       "key": "impressum",
@@ -70,7 +70,7 @@
       "en_url": "https://reverse.emo-changeling.xyz/en/impressum",
       "pl_title": "Impressum - The Reverse Emo Changeling",
       "en_title": "Impressum - The Reverse Emo Changeling",
-      "lastModified": "2026-11-19"
+      "lastModified": "2026-11-28"
     },
     {
       "key": "legal",
@@ -78,10 +78,64 @@
       "en_url": "https://reverse.emo-changeling.xyz/en/legal",
       "pl_title": "Regulamin i Zasady Publikacji - The Reverse Emo Changeling",
       "en_title": "Legal & Policies - The Reverse Emo Changeling",
-      "lastModified": "2026-11-19"
+      "lastModified": "2026-11-28"
     }
   ],
   "articles": [
+    {
+      "issue": "26-2026",
+      "lang": "pl",
+      "title": "Artblock i wypalenie twórcze: dlaczego „złote rady” z neta rujnują ci pasję",
+      "url": "https://reverse.emo-changeling.xyz/pl/26-2026/artblock-i-wypalenie-tworcze",
+      "alternateUrl": "https://reverse.emo-changeling.xyz/en/26-2026/artblock-i-wypalenie-tworcze",
+      "publishDate": "2026-11-28",
+      "lastModified": "2026-11-28"
+    },
+    {
+      "issue": "26-2026",
+      "lang": "pl",
+      "title": "Byłem dziwnym dzieckiem... Przeglądam „Zniszcz ten dziennik” po latach",
+      "url": "https://reverse.emo-changeling.xyz/pl/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik",
+      "alternateUrl": "https://reverse.emo-changeling.xyz/en/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik",
+      "publishDate": "2026-11-28",
+      "lastModified": "2026-11-28"
+    },
+    {
+      "issue": "26-2026",
+      "lang": "pl",
+      "title": "Czy można nie lubić TX2?",
+      "url": "https://reverse.emo-changeling.xyz/pl/26-2026/czy-mozna-nie-lubic-tx2",
+      "alternateUrl": "https://reverse.emo-changeling.xyz/en/26-2026/czy-mozna-nie-lubic-tx2",
+      "publishDate": "2026-11-28",
+      "lastModified": "2026-11-28"
+    },
+    {
+      "issue": "26-2026",
+      "lang": "en",
+      "title": "Art Block & Creative Burnout: Why Internet \"Pro Tips\" Are Ruining Your Passion",
+      "url": "https://reverse.emo-changeling.xyz/en/26-2026/artblock-i-wypalenie-tworcze",
+      "alternateUrl": "https://reverse.emo-changeling.xyz/pl/26-2026/artblock-i-wypalenie-tworcze",
+      "publishDate": "2026-11-28",
+      "lastModified": "2026-11-28"
+    },
+    {
+      "issue": "26-2026",
+      "lang": "en",
+      "title": "I Was a Weird Kid... Going Through My Old \"Wreck This Journal\" Years Later",
+      "url": "https://reverse.emo-changeling.xyz/en/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik",
+      "alternateUrl": "https://reverse.emo-changeling.xyz/pl/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik",
+      "publishDate": "2026-11-28",
+      "lastModified": "2026-11-28"
+    },
+    {
+      "issue": "26-2026",
+      "lang": "en",
+      "title": "Can You Dislike TX2?",
+      "url": "https://reverse.emo-changeling.xyz/en/26-2026/czy-mozna-nie-lubic-tx2",
+      "alternateUrl": "https://reverse.emo-changeling.xyz/pl/26-2026/czy-mozna-nie-lubic-tx2",
+      "publishDate": "2026-11-28",
+      "lastModified": "2026-11-28"
+    },
     {
       "issue": "25-2026",
       "lang": "pl",
@@ -148,7 +202,7 @@
     {
       "issue": "24-2026",
       "lang": "en",
-      "title": "\"We Are the Press?!\" - How an Emo Kid Became a Reporter, and The Reverse Emo Changeling Became an Official Magazine",
+      "title": "\"We Are the Press?!\" - How an Emo Kid Became a Reporter and TREC Became an Official Magazine",
       "url": "https://reverse.emo-changeling.xyz/en/24-2026/we-are-the-press-how-an-emo-kid",
       "alternateUrl": "https://reverse.emo-changeling.xyz/pl/24-2026/jestesmy-prasa-jak-emo-kid",
       "publishDate": "2026-10-10",
