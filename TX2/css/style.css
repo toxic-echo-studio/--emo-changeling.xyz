@@ -1026,6 +1026,10 @@ s, del {
 /* ==========================================================================
    News & Rumors Styles
    ========================================================================== */
+.central-container:has(.news-container) {
+    max-width: 100%;
+}
+
 .news-container {
     display: flex;
     flex-direction: column;
@@ -1073,11 +1077,12 @@ s, del {
 
 .news-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
 .news-card {
+    min-width: 0;
     background-color: rgba(5, 11, 26, 0.6);
     border: 1px solid var(--border-color);
     border-radius: 4px;
@@ -1269,6 +1274,12 @@ s, del {
     border-radius: 2px;
 }
 
+@media (max-width: 900px) {
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 @media (max-width: 768px) {
     .main-wrapper:has(.news-container) {
         padding: 0 15px;
@@ -1278,16 +1289,18 @@ s, del {
         padding: 20px 12px;
     }
 
-    .news-grid {
-        grid-template-columns: 1fr;
-    }
-
     .news-drop {
         padding: 10px;
     }
 
     .news-card {
         padding: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+    .news-grid {
+        grid-template-columns: 1fr;
     }
 }
 
