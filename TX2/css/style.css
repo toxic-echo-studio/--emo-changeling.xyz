@@ -1270,12 +1270,24 @@ s, del {
 }
 
 @media (max-width: 768px) {
+    .main-wrapper:has(.news-container) {
+        padding: 0 15px;
+    }
+
+    .central-container:has(.news-container) {
+        padding: 20px 12px;
+    }
+
     .news-grid {
         grid-template-columns: 1fr;
     }
 
     .news-drop {
-        padding: 16px;
+        padding: 10px;
+    }
+
+    .news-card {
+        padding: 14px;
     }
 }
 
