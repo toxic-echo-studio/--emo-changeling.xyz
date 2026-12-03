@@ -1,7 +1,7 @@
 {
   "name": "TX2 Unofficial Fansite",
-  "version": "1.2.3",
-  "lastUpdated": "2026-12-02",
+  "version": "1.2.4",
+  "lastUpdated": "2026-12-03",
   "url": "https://tx2.emo-changeling.xyz/",
   "languages": {
     "en": "https://tx2.emo-changeling.xyz/",
@@ -218,6 +218,11 @@
       "slug": "tx2-2027-vip-packages-sound-rink-no-box-office",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-2027-vip-packages-sound-rink-no-box-office",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-2027-vip-packages-sound-rink-no-box-office"
+    },
+    {
+      "slug": "tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta"
     },
     {
       "slug": "uk-headline-tour-electric-ballroom",
