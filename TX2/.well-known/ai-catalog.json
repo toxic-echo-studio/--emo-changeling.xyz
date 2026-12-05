@@ -1,7 +1,7 @@
 {
   "name": "TX2 Unofficial Fansite",
-  "version": "1.2.4",
-  "lastUpdated": "2026-12-03",
+  "version": "1.2.5",
+  "lastUpdated": "2026-12-05",
   "url": "https://tx2.emo-changeling.xyz/",
   "languages": {
     "en": "https://tx2.emo-changeling.xyz/",
@@ -223,6 +223,16 @@
       "slug": "tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta"
+    },
+    {
+      "slug": "tx2-tour-2027-europe-ticket-prices-berlin-warsaw-amsterdam",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-tour-2027-europe-ticket-prices-berlin-warsaw-amsterdam",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-tour-2027-europe-ticket-prices-berlin-warsaw-amsterdam"
+    },
+    {
+      "slug": "tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk"
     },
     {
       "slug": "uk-headline-tour-electric-ballroom",
