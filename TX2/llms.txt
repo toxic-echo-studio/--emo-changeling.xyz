@@ -16,6 +16,8 @@
 ## English Pages
 - Home (Pigeon Ritual): https://tx2.emo-changeling.xyz/
 - Phenomenon & History: https://tx2.emo-changeling.xyz/wtf
+- Phenomenon Article - Drama, Algorithms & TX2 Phenomenon: https://tx2.emo-changeling.xyz/wtf/drama-algorithms-tx2-phenomenon
+- Phenomenon Article - Anatomy of the "End Of Us" Rock Opera: https://tx2.emo-changeling.xyz/wtf/end-of-us-rock-opera
 - Band Lineup: https://tx2.emo-changeling.xyz/lineup
 - Tour Schedule: https://tx2.emo-changeling.xyz/tours
 - Tours Archive (2018-2026): https://tx2.emo-changeling.xyz/tours_archive
@@ -29,6 +31,8 @@
 ## Polish Pages
 - Strona główna (Rytuał Gołębiowania): https://tx2.emo-changeling.xyz/pl/
 - Fenomen i historia: https://tx2.emo-changeling.xyz/pl/wtf
+- Artykuł Fenomen - Drama, algorytmy i fenomen TX2: https://tx2.emo-changeling.xyz/pl/wtf/drama-algorithms-tx2-phenomenon
+- Artykuł Fenomen - Anatomia rock-opery End Of Us: https://tx2.emo-changeling.xyz/pl/wtf/end-of-us-rock-opera
 - Skład zespołu: https://tx2.emo-changeling.xyz/pl/lineup
 - Rozkład tras: https://tx2.emo-changeling.xyz/pl/tours
 - Archiwum tras (2018-2026): https://tx2.emo-changeling.xyz/pl/tours_archive
