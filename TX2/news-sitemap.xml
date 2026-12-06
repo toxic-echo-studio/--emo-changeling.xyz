@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:00:00+00:00</news:publication_date>
+      <news:title>NOT BROKEN ENOUGH TOUR IS OFFICIALLY A WRAP! HUGE CONGRATS TO TX2!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:00:00+00:00</news:publication_date>
+      <news:title>NOT BROKEN ENOUGH TOUR OFICJALNIE ZA NAMI! WIELKIE GRATULACJE DLA TX2!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://tx2.emo-changeling.xyz/news/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk</loc>
     <news:news>
       <news:publication>
@@ -43,28 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T12:00:00+00:00</news:publication_date>
       <news:title>GEOGRAFIA PORTFELA NA TRASIE 2027: DLACZEGO BILET NA TX2 W BERLINIE KOSZTUJE NIEMAL POŁOWĘ WIĘCEJ NIŻ W WARSZAWIE I AMSTERDAMIE?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://tx2.emo-changeling.xyz/news/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta</loc>
-    <news:news>
-      <news:publication>
-        <news:name>TX2 Unofficial Fansite</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T12:00:00+00:00</news:publication_date>
-      <news:title>TX2 ANNOUNCES FIRST-EVER JAPAN TOUR FOR APRIL 2027: TOKYO ONE-MAN LIVE &amp; KAWASAKI SHOW</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta</loc>
-    <news:news>
-      <news:publication>
-        <news:name>TX2 Unofficial Fansite</news:name>
-        <news:language>pl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T12:00:00+00:00</news:publication_date>
-      <news:title>TX2 OGŁASZA PIERWSZĄ TRASĘ W JAPONII: OD KAMIENNEJ PIWNICY W TOKIO PO KAWASAKI (KWIECIEŃ 2027)</news:title>
     </news:news>
   </url>
 </urlset>

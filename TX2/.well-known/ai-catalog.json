@@ -1,7 +1,7 @@
 {
   "name": "TX2 Unofficial Fansite",
-  "version": "1.2.5",
-  "lastUpdated": "2026-12-05",
+  "version": "1.2.6",
+  "lastUpdated": "2026-12-06",
   "url": "https://tx2.emo-changeling.xyz/",
   "languages": {
     "en": "https://tx2.emo-changeling.xyz/",
@@ -223,6 +223,11 @@
       "slug": "tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta"
+    },
+    {
+      "slug": "tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown"
     },
     {
       "slug": "tx2-tour-2027-europe-ticket-prices-berlin-warsaw-amsterdam",

@@ -1578,6 +1578,30 @@ s, del {
     text-shadow: 0 0 8px var(--accent-red-glow);
 }
 
+.event-source {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-dimmed);
+    line-height: 1.6;
+}
+
+.event-source strong {
+    color: var(--text-main);
+}
+
+.event-source a,
+.event-source a:visited {
+    color: var(--accent-red);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.event-source a:hover {
+    color: #ff6b6b;
+    text-shadow: 0 0 8px var(--accent-red-glow);
+}
+
 /* ==========================================================================
    Czytelnosc linkow w tresci oraz adresow mailto
    ========================================================================== */
