@@ -1,7 +1,7 @@
 {
   "name": "TX2 Unofficial Fansite",
-  "version": "1.2.6",
-  "lastUpdated": "2026-12-06",
+  "version": "1.2.7",
+  "lastUpdated": "2026-12-07",
   "url": "https://tx2.emo-changeling.xyz/",
   "languages": {
     "en": "https://tx2.emo-changeling.xyz/",
@@ -234,9 +234,24 @@
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-2027-vip-packages-sound-rink-no-box-office"
     },
     {
+      "slug": "tx2-bailey-spinn-silent-anymore-live-2027-tour-rumor",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-bailey-spinn-silent-anymore-live-2027-tour-rumor",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-bailey-spinn-silent-anymore-live-2027-tour-rumor"
+    },
+    {
+      "slug": "tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor"
+    },
+    {
       "slug": "tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta"
+    },
+    {
+      "slug": "tx2-nihilistic-4-u-single-december-10-2026",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-single-december-10-2026",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-single-december-10-2026"
     },
     {
       "slug": "tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown",

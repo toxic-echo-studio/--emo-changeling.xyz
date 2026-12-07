@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-single-december-10-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:00:00+00:00</news:publication_date>
+      <news:title>New Single 'Nihilistic 4 U' Drops December 10!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-single-december-10-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:00:00+00:00</news:publication_date>
+      <news:title>Nowy singiel „Nihilistic 4 U” - premiera już 10 grudnia!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:00:00+00:00</news:publication_date>
+      <news:title>Rumor: New EP or Bigger Release Coming Before the 2027 EU/UK Tour?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:00:00+00:00</news:publication_date>
+      <news:title>Plotka: Nowa EP-ka albo większy rzut materiału przed trasą EU/UK?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-bailey-spinn-silent-anymore-live-2027-tour-rumor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:00:00+00:00</news:publication_date>
+      <news:title>Rumor: Joint Live Performance of 'silent anymore' with Bailey Spinn on the 2027 Tour?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-bailey-spinn-silent-anymore-live-2027-tour-rumor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:00:00+00:00</news:publication_date>
+      <news:title>Plotka: Wspólne wykonanie „silent anymore” z Bailey Spinn na trasie 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://tx2.emo-changeling.xyz/news/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown</loc>
     <news:news>
       <news:publication>
