@@ -1,4 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-single-december-10-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:00:00+00:00</news:publication_date>
+      <news:title>New Single 'Nihilistic 4 U' Drops December 10!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-single-december-10-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:00:00+00:00</news:publication_date>
+      <news:title>Nowy singiel „Nihilistic 4 U” - premiera już 10 grudnia!</news:title>
+    </news:news>
+  </url>
 </urlset>
