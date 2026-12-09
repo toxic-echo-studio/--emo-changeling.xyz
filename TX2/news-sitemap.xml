@@ -2,25 +2,69 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-single-december-10-2026</loc>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-live-debut-pigeons-lyrics-hopeless-records</loc>
     <news:news>
       <news:publication>
         <news:name>TX2 Unofficial Fansite</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-07T12:00:00+00:00</news:publication_date>
-      <news:title>New Single 'Nihilistic 4 U' Drops December 10!</news:title>
+      <news:publication_date>2026-12-10T12:00:00+00:00</news:publication_date>
+      <news:title>'Nihilistic 4 U' Live Debut in Oklahoma City (Dec 5), Hopeless Records Return &amp; Pigeons in Verse 1!</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-single-december-10-2026</loc>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-live-debut-pigeons-lyrics-hopeless-records</loc>
     <news:news>
       <news:publication>
         <news:name>TX2 Unofficial Fansite</news:name>
         <news:language>pl</news:language>
       </news:publication>
-      <news:publication_date>2026-12-07T12:00:00+00:00</news:publication_date>
-      <news:title>Nowy singiel „Nihilistic 4 U” - premiera już 10 grudnia!</news:title>
+      <news:publication_date>2026-12-10T12:00:00+00:00</news:publication_date>
+      <news:title>„Nihilistic 4 U” - debiut koncertowy w Oklahoma City (05.12), powrót do Hopeless Records i... gołębie w pierwszym wersie!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00+00:00</news:publication_date>
+      <news:title>Glasgow Show (March 10, 2027) Officially Upgraded from Cathouse to Slay Glasgow!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00+00:00</news:publication_date>
+      <news:title>Oficjalny upgrade klubu w Glasgow (10.03.2027) - z Cathouse do Slay Glasgow!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-bailey-spinn-sound-rink-double-vip-barricade-rumor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00+00:00</news:publication_date>
+      <news:title>Rumor: Double Sound Rink VIP (TX2 + Bailey Spinn) - Who Gets Front-Row Barricade First at Hydrozagadka?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-bailey-spinn-sound-rink-double-vip-barricade-rumor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00+00:00</news:publication_date>
+      <news:title>Plotka: Podwójny VIP na Sound Rink (TX2 + Bailey Spinn) - kto pierwszy wejdzie pod barierki w Hydrozagadce?</news:title>
     </news:news>
   </url>
 </urlset>

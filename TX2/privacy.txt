@@ -1,6 +1,6 @@
 TX2 Unofficial Fansite - Privacy Notice
-Version: 1.2.7
-Last Updated: 2026-12-07
+Version: 1.2.8
+Last Updated: 2026-12-10
 
 Project: TX2 Unofficial Fansite ("TX2 Pigeonification Ritual")
 Co-creators: Nico Łach (Zebroid) and Mighn Taghor
