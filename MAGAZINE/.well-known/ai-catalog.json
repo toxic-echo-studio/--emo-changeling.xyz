@@ -1,8 +1,8 @@
 {
   "name": "The Reverse Emo Changeling",
   "description": "Independent bilingual social-artistic magazine and e-zine (PL/EN) published by Toxic Echo Studio.",
-  "version": "1.12.0",
-  "lastUpdated": "2026-11-28",
+  "version": "1.13.0",
+  "lastUpdated": "2026-12-12",
   "url": "https://reverse.emo-changeling.xyz/",
   "languages": [
     "pl",
@@ -38,7 +38,7 @@
       "pl_url": "https://reverse.emo-changeling.xyz/",
       "en_title": "The Reverse Emo Changeling | Language Selection (PL/EN)",
       "pl_title": "The Reverse Emo Changeling | Wybór wydania (PL/EN)",
-      "lastModified": "2026-11-28"
+      "lastModified": "2026-12-12"
     },
     {
       "key": "portal",
@@ -46,7 +46,7 @@
       "en_url": "https://reverse.emo-changeling.xyz/en/",
       "pl_title": "The Reverse Emo Changeling - Wydanie Polskie (PL)",
       "en_title": "The Reverse Emo Changeling - English Edition (EN)",
-      "lastModified": "2026-11-28"
+      "lastModified": "2026-12-12"
     },
     {
       "key": "archive",
@@ -54,7 +54,7 @@
       "en_url": "https://reverse.emo-changeling.xyz/en/archive",
       "pl_title": "Archiwum - The Reverse Emo Changeling",
       "en_title": "Archive - The Reverse Emo Changeling",
-      "lastModified": "2026-11-28"
+      "lastModified": "2026-12-12"
     },
     {
       "key": "team",
@@ -62,7 +62,7 @@
       "en_url": "https://reverse.emo-changeling.xyz/en/team",
       "pl_title": "Zespół Redakcyjny - The Reverse Emo Changeling",
       "en_title": "Editorial Team - The Reverse Emo Changeling",
-      "lastModified": "2026-11-28"
+      "lastModified": "2026-12-12"
     },
     {
       "key": "impressum",
@@ -70,7 +70,7 @@
       "en_url": "https://reverse.emo-changeling.xyz/en/impressum",
       "pl_title": "Impressum - The Reverse Emo Changeling",
       "en_title": "Impressum - The Reverse Emo Changeling",
-      "lastModified": "2026-11-28"
+      "lastModified": "2026-12-12"
     },
     {
       "key": "legal",
@@ -78,10 +78,46 @@
       "en_url": "https://reverse.emo-changeling.xyz/en/legal",
       "pl_title": "Regulamin i Zasady Publikacji - The Reverse Emo Changeling",
       "en_title": "Legal & Policies - The Reverse Emo Changeling",
-      "lastModified": "2026-11-28"
+      "lastModified": "2026-12-12"
     }
   ],
   "articles": [
+    {
+      "issue": "27-2026",
+      "lang": "pl",
+      "title": "DID - Jak to zrozumieć?",
+      "url": "https://reverse.emo-changeling.xyz/pl/27-2026/did-jak-to-zrozumiec",
+      "alternateUrl": "https://reverse.emo-changeling.xyz/en/27-2026/did-jak-to-zrozumiec",
+      "publishDate": "2026-12-12",
+      "lastModified": "2026-12-12"
+    },
+    {
+      "issue": "27-2026",
+      "lang": "pl",
+      "title": "Segregacja wiekowa - zbawienie dla młodzieży czy apartheid wiekowy?",
+      "url": "https://reverse.emo-changeling.xyz/pl/27-2026/segregacja-wiekowa-apartheid-czy-ochrona",
+      "alternateUrl": "https://reverse.emo-changeling.xyz/en/27-2026/segregacja-wiekowa-apartheid-czy-ochrona",
+      "publishDate": "2026-12-12",
+      "lastModified": "2026-12-12"
+    },
+    {
+      "issue": "27-2026",
+      "lang": "en",
+      "title": "DID - We try explain.",
+      "url": "https://reverse.emo-changeling.xyz/en/27-2026/did-jak-to-zrozumiec",
+      "alternateUrl": "https://reverse.emo-changeling.xyz/pl/27-2026/did-jak-to-zrozumiec",
+      "publishDate": "2026-12-12",
+      "lastModified": "2026-12-12"
+    },
+    {
+      "issue": "27-2026",
+      "lang": "en",
+      "title": "Age Segregation - Youth Protection or Age Apartheid?",
+      "url": "https://reverse.emo-changeling.xyz/en/27-2026/segregacja-wiekowa-apartheid-czy-ochrona",
+      "alternateUrl": "https://reverse.emo-changeling.xyz/pl/27-2026/segregacja-wiekowa-apartheid-czy-ochrona",
+      "publishDate": "2026-12-12",
+      "lastModified": "2026-12-12"
+    },
     {
       "issue": "26-2026",
       "lang": "pl",

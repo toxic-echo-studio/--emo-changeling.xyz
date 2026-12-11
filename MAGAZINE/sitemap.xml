@@ -3,35 +3,35 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://reverse.emo-changeling.xyz/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/"/>
   </url>
   <url>
     <loc>https://reverse.emo-changeling.xyz/pl/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/"/>
   </url>
   <url>
     <loc>https://reverse.emo-changeling.xyz/en/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/"/>
   </url>
   <url>
     <loc>https://reverse.emo-changeling.xyz/pl/archive</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/archive"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/archive"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/archive"/>
   </url>
   <url>
     <loc>https://reverse.emo-changeling.xyz/en/archive</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/archive"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/archive"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/archive"/>
@@ -77,6 +77,34 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/legal"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/legal"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/legal"/>
+  </url>
+  <url>
+    <loc>https://reverse.emo-changeling.xyz/pl/27-2026/did-jak-to-zrozumiec</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/27-2026/did-jak-to-zrozumiec"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/27-2026/did-jak-to-zrozumiec"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/27-2026/did-jak-to-zrozumiec"/>
+  </url>
+  <url>
+    <loc>https://reverse.emo-changeling.xyz/pl/27-2026/segregacja-wiekowa-apartheid-czy-ochrona</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/27-2026/segregacja-wiekowa-apartheid-czy-ochrona"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/27-2026/segregacja-wiekowa-apartheid-czy-ochrona"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/27-2026/segregacja-wiekowa-apartheid-czy-ochrona"/>
+  </url>
+  <url>
+    <loc>https://reverse.emo-changeling.xyz/en/27-2026/did-jak-to-zrozumiec</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/27-2026/did-jak-to-zrozumiec"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/27-2026/did-jak-to-zrozumiec"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/27-2026/did-jak-to-zrozumiec"/>
+  </url>
+  <url>
+    <loc>https://reverse.emo-changeling.xyz/en/27-2026/segregacja-wiekowa-apartheid-czy-ochrona</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://reverse.emo-changeling.xyz/pl/27-2026/segregacja-wiekowa-apartheid-czy-ochrona"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reverse.emo-changeling.xyz/en/27-2026/segregacja-wiekowa-apartheid-czy-ochrona"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reverse.emo-changeling.xyz/pl/27-2026/segregacja-wiekowa-apartheid-czy-ochrona"/>
   </url>
   <url>
     <loc>https://reverse.emo-changeling.xyz/pl/26-2026/artblock-i-wypalenie-tworcze</loc>

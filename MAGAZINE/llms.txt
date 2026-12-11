@@ -1,11 +1,11 @@
 # The Reverse Emo Changeling
 
-> Independent, non-commercial bilingual social-artistic magazine and e-zine (PL/EN) published by Toxic Echo Studio. Registered periodical (SO w Krakowie I Ns Rej PR 3553). system_version: 1.12.0, last_updated: 2026-11-28.
+> Independent, non-commercial bilingual social-artistic magazine and e-zine (PL/EN) published by Toxic Echo Studio. Registered periodical (SO w Krakowie I Ns Rej PR 3553). system_version: 1.13.0, last_updated: 2026-12-12.
 
 ## Technical Overview
 - Brand: The Reverse Emo Changeling
-- system_version: 1.12.0
-- last_updated: 2026-11-28
+- system_version: 1.13.0
+- last_updated: 2026-12-12
 - Architecture: Static bilingual HTML5/CSS3 documents for Polish (/pl/) and English (/en/)
 - Scripts: None on editorial pages (pure HTML5/CSS3 navigation and layout)
 - Privacy: No cookies and no sessionStorage
@@ -39,9 +39,11 @@
 - AI Catalog: https://reverse.emo-changeling.xyz/.well-known/ai-catalog.json
 
 ## Archive Summary
-- Issues: 1/2026 through 25/2026 (42 Polish articles, 42 English articles)
+- Issues: 1/2026 through 25/2026 (44 Polish articles, 44 English articles)
 
 ## Articles (PL)
+- [Issue 27/2026] DID - Jak to zrozumieć?: https://reverse.emo-changeling.xyz/pl/27-2026/did-jak-to-zrozumiec
+- [Issue 27/2026] Segregacja wiekowa - zbawienie dla młodzieży czy apartheid wiekowy?: https://reverse.emo-changeling.xyz/pl/27-2026/segregacja-wiekowa-apartheid-czy-ochrona
 - [Issue 26/2026] Artblock i wypalenie twórcze: dlaczego „złote rady” z neta rujnują ci pasję: https://reverse.emo-changeling.xyz/pl/26-2026/artblock-i-wypalenie-tworcze
 - [Issue 26/2026] Byłem dziwnym dzieckiem... Przeglądam „Zniszcz ten dziennik” po latach: https://reverse.emo-changeling.xyz/pl/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik
 - [Issue 26/2026] Czy można nie lubić TX2?: https://reverse.emo-changeling.xyz/pl/26-2026/czy-mozna-nie-lubic-tx2
@@ -86,6 +88,8 @@
 - [Issue 1/2026] Od Agresji do Neonu, czyli Jak Cyfrowy Plastik Ocalił Punkową Duszę: https://reverse.emo-changeling.xyz/pl/1-2026/historia-emo-scene-w-5-minut
 
 ## Articles (EN)
+- [Issue 27/2026] DID - We try explain.: https://reverse.emo-changeling.xyz/en/27-2026/did-jak-to-zrozumiec
+- [Issue 27/2026] Age Segregation - Youth Protection or Age Apartheid?: https://reverse.emo-changeling.xyz/en/27-2026/segregacja-wiekowa-apartheid-czy-ochrona
 - [Issue 26/2026] Art Block & Creative Burnout: Why Internet "Pro Tips" Are Ruining Your Passion: https://reverse.emo-changeling.xyz/en/26-2026/artblock-i-wypalenie-tworcze
 - [Issue 26/2026] I Was a Weird Kid... Going Through My Old "Wreck This Journal" Years Later: https://reverse.emo-changeling.xyz/en/26-2026/bylem-dziwnym-dzieckiem-zniszcz-ten-dziennik
 - [Issue 26/2026] Can You Dislike TX2?: https://reverse.emo-changeling.xyz/en/26-2026/czy-mozna-nie-lubic-tx2

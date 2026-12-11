@@ -29,8 +29,8 @@ Main humans.txt: https://emo-changeling.xyz/humans.txt
 TX2 Support: https://tx2.emo-changeling.xyz
 
 /* SITE METRICS */
-Version: 1.12.0
-Last update: 2026-11-28
+Version: 1.13.0
+Last update: 2026-12-12
 Standards: HTML5, CSS3, Semantic Web, Schema.org (Periodical & Article), WCAG AA
 Components: sitemap.xml, robots.txt, llms.txt, ai.txt, rss-pl.xml, rss-en.xml
 Language Editions: Polish (/pl/), English (/en/)
