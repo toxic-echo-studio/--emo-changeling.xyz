@@ -12,6 +12,12 @@
 /impressum
   Cache-Control: public, max-age=21600, must-revalidate
 
+/did
+  Cache-Control: public, max-age=21600, must-revalidate
+
+/did-en
+  Cache-Control: public, max-age=21600, must-revalidate
+
 /pl/
   Cache-Control: public, max-age=300, must-revalidate
 
