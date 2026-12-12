@@ -2,25 +2,69 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-live-debut-pigeons-lyrics-hopeless-records</loc>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-copenhagen-pumpehuset-february-17-2027-denmark-debut</loc>
     <news:news>
       <news:publication>
         <news:name>TX2 Unofficial Fansite</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T12:00:00+00:00</news:publication_date>
-      <news:title>'Nihilistic 4 U' Live Debut in Oklahoma City (Dec 5), Hopeless Records Return &amp; Pigeons in Verse 1!</news:title>
+      <news:publication_date>2026-12-12T12:00:00+00:00</news:publication_date>
+      <news:title>New EU 2027 Tour Stop! TX2 Announces First-Ever Concert in Denmark (Copenhagen, Feb 17) - The Pre-Poland Routing Gap Is Closed!</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-live-debut-pigeons-lyrics-hopeless-records</loc>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-copenhagen-pumpehuset-february-17-2027-denmark-debut</loc>
     <news:news>
       <news:publication>
         <news:name>TX2 Unofficial Fansite</news:name>
         <news:language>pl</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T12:00:00+00:00</news:publication_date>
-      <news:title>„Nihilistic 4 U” - debiut koncertowy w Oklahoma City (05.12), powrót do Hopeless Records i... gołębie w pierwszym wersie!</news:title>
+      <news:publication_date>2026-12-12T12:00:00+00:00</news:publication_date>
+      <news:title>Nowy przystanek na trasie EU 2027! TX2 ogłasza pierwszy w historii koncert w Danii (Kopenhaga, 17 lutego) - luka w kalendarzu przed Polską domknięta!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00+00:00</news:publication_date>
+      <news:title>Inside the 'Nihilistic 4 U' Drop: Evan's Official Girlfriend Reveal, Conquering Europe with Bailey Spinn &amp; Kerrang!'s Hilarious 'Evan Peters' Blunder!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00+00:00</news:publication_date>
+      <news:title>Kulisy premiery „Nihilistic 4 U”: Oficjalny „Girlfriend Reveal” Evana, obietnica wspólnego podboju Europy z Bailey Spinn i... komiczna wpadka magazynu Kerrang!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00+00:00</news:publication_date>
+      <news:title>How Long Will TX2's Headlining Set Actually Be in Warsaw &amp; Europe? Hard Clues from German Fan Reports (70 Non-Stop Minutes!) &amp; The '℗ 2026 TX2 Music LLC' Copyright Puzzle</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00+00:00</news:publication_date>
+      <news:title>Ile dokładnie potrwa headlinerski koncert TX2 w Warszawie i Europie? Twardy trop z niemieckich raportów koncertowych (70 minut bez hamulców!) oraz zagadka „℗ 2026 TX2 Music LLC”</news:title>
     </news:news>
   </url>
 </urlset>

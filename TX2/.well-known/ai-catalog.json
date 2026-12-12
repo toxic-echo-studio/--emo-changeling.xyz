@@ -1,7 +1,7 @@
 {
   "name": "TX2 Unofficial Fansite",
-  "version": "1.2.8",
-  "lastUpdated": "2026-12-10",
+  "version": "1.2.9",
+  "lastUpdated": "2026-12-12",
   "url": "https://tx2.emo-changeling.xyz/",
   "languages": {
     "en": "https://tx2.emo-changeling.xyz/",
@@ -16,7 +16,13 @@
       "assets/tours.js"
     ],
     "fonts": "Self-hosted Inter WOFF2 (assets/fonts/inter-latin.woff2, assets/fonts/inter-latin-ext.woff2)",
-    "storage": "No cookies and no sessionStorage"
+    "storage": "No cookies and no sessionStorage",
+    "tx2_official_reach_dec_2026": {
+      "global_streams": "213+ million",
+      "social_followers": "4.5+ million",
+      "latest_single": "Nihilistic 4 U (2026-12-10, ℗ 2026 TX2 Music LLC / Hopeless Records PR)",
+      "latest_tour_addition": "2027-02-17 Copenhagen, Denmark - Pumpehuset (Sort Sal)"
+    }
   },
   "credits": {
     "creators": [
@@ -244,6 +250,11 @@
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-bailey-spinn-sound-rink-double-vip-barricade-rumor"
     },
     {
+      "slug": "tx2-copenhagen-pumpehuset-february-17-2027-denmark-debut",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-copenhagen-pumpehuset-february-17-2027-denmark-debut",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-copenhagen-pumpehuset-february-17-2027-denmark-debut"
+    },
+    {
       "slug": "tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor"
@@ -257,6 +268,16 @@
       "slug": "tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027"
+    },
+    {
+      "slug": "tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle"
+    },
+    {
+      "slug": "tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters"
     },
     {
       "slug": "tx2-nihilistic-4-u-live-debut-pigeons-lyrics-hopeless-records",

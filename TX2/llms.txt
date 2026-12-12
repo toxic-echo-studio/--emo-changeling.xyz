@@ -1,15 +1,17 @@
 # TX2 Unofficial Fansite
 
-> Independent, non-commercial bilingual fan site for the TX2 Pigeonification Ritual campaign and band archive. Version 1.2.8, Last Updated 2026-12-10.
+> Independent, non-commercial bilingual fan site for the TX2 Pigeonification Ritual campaign and band archive. Version 1.2.9, Last Updated 2026-12-12.
 
 ## Technical Overview
 - Brand: TX2 Unofficial Fansite
-- Version: 1.2.8
-- Last Updated: 2026-12-10
+- Version: 1.2.9
+- Last Updated: 2026-12-12
 - Architecture: Separate static HTML documents for English and Polish (/pl/... and /news/pl/)
 - Fonts: Self-hosted Inter WOFF2 fonts (inter-latin.woff2 and inter-latin-ext.woff2)
 - UI & Scripts: Pure HTML and CSS UI plus lightweight lightbox.js and tours.js
 - Privacy: No cookies and no sessionStorage
+- TX2 Official Reach (Dec 2026): 213+ million global streams, 4.5+ million combined social followers
+- Latest Release & Tour Update (Dec 2026): Single "Nihilistic 4 U" (2026-12-10, ℗ 2026 TX2 Music LLC / Hopeless Records PR); new EU 2027 stop added in Copenhagen, Denmark (Pumpehuset, 2027-02-17, mobile-only tickets)
 - Favicon Attribution: kalashnyk (https://aticon.com/authors/kalashnyk)
 - Contact: tx2pigeon@emo-changeling.xyz, admin@toxic-echo.studio
 
@@ -72,9 +74,12 @@
 - https://tx2.emo-changeling.xyz/news/tx2-2027-vip-packages-sound-rink-no-box-office
 - https://tx2.emo-changeling.xyz/news/tx2-bailey-spinn-silent-anymore-live-2027-tour-rumor
 - https://tx2.emo-changeling.xyz/news/tx2-bailey-spinn-sound-rink-double-vip-barricade-rumor
+- https://tx2.emo-changeling.xyz/news/tx2-copenhagen-pumpehuset-february-17-2027-denmark-debut
 - https://tx2.emo-changeling.xyz/news/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor
 - https://tx2.emo-changeling.xyz/news/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta
 - https://tx2.emo-changeling.xyz/news/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027
+- https://tx2.emo-changeling.xyz/news/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle
+- https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-live-debut-pigeons-lyrics-hopeless-records
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-single-december-10-2026
 - https://tx2.emo-changeling.xyz/news/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown
@@ -110,9 +115,12 @@
 - https://tx2.emo-changeling.xyz/news/pl/tx2-2027-vip-packages-sound-rink-no-box-office
 - https://tx2.emo-changeling.xyz/news/pl/tx2-bailey-spinn-silent-anymore-live-2027-tour-rumor
 - https://tx2.emo-changeling.xyz/news/pl/tx2-bailey-spinn-sound-rink-double-vip-barricade-rumor
+- https://tx2.emo-changeling.xyz/news/pl/tx2-copenhagen-pumpehuset-february-17-2027-denmark-debut
 - https://tx2.emo-changeling.xyz/news/pl/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor
 - https://tx2.emo-changeling.xyz/news/pl/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta
 - https://tx2.emo-changeling.xyz/news/pl/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027
+- https://tx2.emo-changeling.xyz/news/pl/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle
+- https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-live-debut-pigeons-lyrics-hopeless-records
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-single-december-10-2026
 - https://tx2.emo-changeling.xyz/news/pl/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown
