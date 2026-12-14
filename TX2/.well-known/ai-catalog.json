@@ -1,7 +1,7 @@
 {
   "name": "TX2 Unofficial Fansite",
-  "version": "1.2.9",
-  "lastUpdated": "2026-12-12",
+  "version": "1.3.0",
+  "lastUpdated": "2026-12-14",
   "url": "https://tx2.emo-changeling.xyz/",
   "languages": {
     "en": "https://tx2.emo-changeling.xyz/",
@@ -275,6 +275,11 @@
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle"
     },
     {
+      "slug": "tx2-hyperonline-emo-sweden-herald-evan-studio-clapback-nihilistic-4-u",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-hyperonline-emo-sweden-herald-evan-studio-clapback-nihilistic-4-u",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-hyperonline-emo-sweden-herald-evan-studio-clapback-nihilistic-4-u"
+    },
+    {
       "slug": "tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters"
@@ -303,6 +308,11 @@
       "slug": "tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk"
+    },
+    {
+      "slug": "tx2-us-tour-2027-leak-the-ring-vip-christian-gates-27-dates",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-us-tour-2027-leak-the-ring-vip-christian-gates-27-dates",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-us-tour-2027-leak-the-ring-vip-christian-gates-27-dates"
     },
     {
       "slug": "uk-headline-tour-electric-ballroom",
