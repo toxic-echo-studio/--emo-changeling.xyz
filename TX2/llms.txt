@@ -1,10 +1,10 @@
 # TX2 Unofficial Fansite
 
-> Independent, non-commercial bilingual fan site for the TX2 Pigeonification Ritual campaign and band archive. Version 1.3.0, Last Updated 2026-12-14.
+> Independent, non-commercial bilingual fan site for the TX2 Pigeonification Ritual campaign and band archive. Version 1.3.1, Last Updated 2026-12-14.
 
 ## Technical Overview
 - Brand: TX2 Unofficial Fansite
-- Version: 1.3.0
+- Version: 1.3.1
 - Last Updated: 2026-12-14
 - Architecture: Separate static HTML documents for English and Polish (/pl/... and /news/pl/)
 - Fonts: Self-hosted Inter WOFF2 fonts (inter-latin.woff2 and inter-latin-ext.woff2)
@@ -76,14 +76,16 @@
 - https://tx2.emo-changeling.xyz/news/tx2-bailey-spinn-sound-rink-double-vip-barricade-rumor
 - https://tx2.emo-changeling.xyz/news/tx2-copenhagen-pumpehuset-february-17-2027-denmark-debut
 - https://tx2.emo-changeling.xyz/news/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor
+- https://tx2.emo-changeling.xyz/news/tx2-evan-thomas-studio-clapback-biphobia-nihilistic-4-u
 - https://tx2.emo-changeling.xyz/news/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta
 - https://tx2.emo-changeling.xyz/news/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027
 - https://tx2.emo-changeling.xyz/news/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle
-- https://tx2.emo-changeling.xyz/news/tx2-hyperonline-emo-sweden-herald-evan-studio-clapback-nihilistic-4-u
+- https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-live-debut-pigeons-lyrics-hopeless-records
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-single-december-10-2026
 - https://tx2.emo-changeling.xyz/news/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown
+- https://tx2.emo-changeling.xyz/news/tx2-sweden-herald-hyperonline-emo-stockholm-debaser-strand-13-plus
 - https://tx2.emo-changeling.xyz/news/tx2-tour-2027-europe-ticket-prices-berlin-warsaw-amsterdam
 - https://tx2.emo-changeling.xyz/news/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk
 - https://tx2.emo-changeling.xyz/news/tx2-us-tour-2027-leak-the-ring-vip-christian-gates-27-dates
@@ -119,14 +121,16 @@
 - https://tx2.emo-changeling.xyz/news/pl/tx2-bailey-spinn-sound-rink-double-vip-barricade-rumor
 - https://tx2.emo-changeling.xyz/news/pl/tx2-copenhagen-pumpehuset-february-17-2027-denmark-debut
 - https://tx2.emo-changeling.xyz/news/pl/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor
+- https://tx2.emo-changeling.xyz/news/pl/tx2-evan-thomas-studio-clapback-biphobia-nihilistic-4-u
 - https://tx2.emo-changeling.xyz/news/pl/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta
 - https://tx2.emo-changeling.xyz/news/pl/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027
 - https://tx2.emo-changeling.xyz/news/pl/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle
-- https://tx2.emo-changeling.xyz/news/pl/tx2-hyperonline-emo-sweden-herald-evan-studio-clapback-nihilistic-4-u
+- https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-live-debut-pigeons-lyrics-hopeless-records
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-single-december-10-2026
 - https://tx2.emo-changeling.xyz/news/pl/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown
+- https://tx2.emo-changeling.xyz/news/pl/tx2-sweden-herald-hyperonline-emo-stockholm-debaser-strand-13-plus
 - https://tx2.emo-changeling.xyz/news/pl/tx2-tour-2027-europe-ticket-prices-berlin-warsaw-amsterdam
 - https://tx2.emo-changeling.xyz/news/pl/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk
 - https://tx2.emo-changeling.xyz/news/pl/tx2-us-tour-2027-leak-the-ring-vip-christian-gates-27-dates

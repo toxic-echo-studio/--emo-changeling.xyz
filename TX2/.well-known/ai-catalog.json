@@ -1,6 +1,6 @@
 {
   "name": "TX2 Unofficial Fansite",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "lastUpdated": "2026-12-14",
   "url": "https://tx2.emo-changeling.xyz/",
   "languages": {
@@ -260,6 +260,11 @@
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor"
     },
     {
+      "slug": "tx2-evan-thomas-studio-clapback-biphobia-nihilistic-4-u",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-evan-thomas-studio-clapback-biphobia-nihilistic-4-u",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-evan-thomas-studio-clapback-biphobia-nihilistic-4-u"
+    },
+    {
       "slug": "tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta"
@@ -275,9 +280,9 @@
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle"
     },
     {
-      "slug": "tx2-hyperonline-emo-sweden-herald-evan-studio-clapback-nihilistic-4-u",
-      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-hyperonline-emo-sweden-herald-evan-studio-clapback-nihilistic-4-u",
-      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-hyperonline-emo-sweden-herald-evan-studio-clapback-nihilistic-4-u"
+      "slug": "tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club"
     },
     {
       "slug": "tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters",
@@ -298,6 +303,11 @@
       "slug": "tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown"
+    },
+    {
+      "slug": "tx2-sweden-herald-hyperonline-emo-stockholm-debaser-strand-13-plus",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-sweden-herald-hyperonline-emo-stockholm-debaser-strand-13-plus",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-sweden-herald-hyperonline-emo-stockholm-debaser-strand-13-plus"
     },
     {
       "slug": "tx2-tour-2027-europe-ticket-prices-berlin-warsaw-amsterdam",
