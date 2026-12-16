@@ -2,25 +2,91 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://tx2.emo-changeling.xyz/news/tx2-evan-thomas-studio-clapback-biphobia-nihilistic-4-u</loc>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-fangs-for-nothing-tour-2027-us-christian-gates-pinknoise</loc>
     <news:news>
       <news:publication>
         <news:name>TX2 Unofficial Fansite</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T12:00:00+00:00</news:publication_date>
-      <news:title>"You Can't Be Gay and Sing About Having a Girlfriend... Oh Yeah?" - Evan Thomas Claps Back at Biphobic Comments Over "Nihilistic 4 U"</news:title>
+      <news:publication_date>2026-12-16T12:00:00+00:00</news:publication_date>
+      <news:title>Leak Confirmed in 24 Hours! TX2 Officially Announces 30-Date "Fangs For Nothing Tour" Across the US with Chri$tian Gate$ &amp; PINKNOISE</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-evan-thomas-studio-clapback-biphobia-nihilistic-4-u</loc>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-fangs-for-nothing-tour-2027-us-christian-gates-pinknoise</loc>
     <news:news>
       <news:publication>
         <news:name>TX2 Unofficial Fansite</news:name>
         <news:language>pl</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T12:00:00+00:00</news:publication_date>
-      <news:title>„Nie możesz być queer i śpiewać o dziewczynie?... O, doprawdy?” - Riposta Evana Thomasa ze studia na bifobiczne komentarze po „Nihilistic 4 U”</news:title>
+      <news:publication_date>2026-12-16T12:00:00+00:00</news:publication_date>
+      <news:title>Przeciek potwierdzony w 24 godziny! TX2 oficjalnie ogłasza 30-koncertową trasę „Fangs For Nothing Tour” po USA z Chri$tian Gate$ i PINKNOISE</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-uk-tour-2027-nottingham-sold-out-scalpers-london-bristol</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:00:00+00:00</news:publication_date>
+      <news:title>UK Ticket Alert! Nottingham Tour Finale (Rescue Rooms) Off Primary Sale as Scalpers Hit £160 - Plus Key Shifts in London &amp; Bristol</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-uk-tour-2027-nottingham-sold-out-scalpers-london-bristol</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:00:00+00:00</news:publication_date>
+      <news:title>Alarm biletowy w Wielkiej Brytanii! Finał w Nottingham (Rescue Rooms) znika z oficjalnych kas, ceny u koników szybują do £160 - zmiany także w Londynie i Bristolu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:00:00+00:00</news:publication_date>
+      <news:title>Second Shot at TX2 Japan Tour 2027! eplus Launches Round 2 Pre-Order Lottery for Tokyo &amp; Kawasaki - Entries Open Through Christmas Eve (Dec 24)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:00:00+00:00</news:publication_date>
+      <news:title>Druga szansa na TX2 w Japonii! Na eplus ruszyła II runda loterii (e+ Pre-Order) na Tokio i Kawasaki - zapisy otwarte do samej Wigilii (24 grudnia)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-distrokid-tx2-music-llc-studio-credits-36k</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:00:00+00:00</news:publication_date>
+      <news:title>The "℗ TX2 Music LLC" Puzzle Solved! "Nihilistic 4 U" Doubles YouTube Views (36K+), Confirms DistroKid Distribution &amp; Full Studio Band Credits</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-distrokid-tx2-music-llc-studio-credits-36k</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:00:00+00:00</news:publication_date>
+      <news:title>Zagadka „℗ TX2 Music LLC” rozwiązana! „Nihilistic 4 U” podwaja wyświetlenia na YouTube (36K+), ujawnia dystrybucję przez DistroKid i pełny skład studyjny</news:title>
     </news:news>
   </url>
 </urlset>

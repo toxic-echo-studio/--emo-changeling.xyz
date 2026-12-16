@@ -1,7 +1,7 @@
 {
   "name": "TX2 Unofficial Fansite",
-  "version": "1.3.1",
-  "lastUpdated": "2026-12-14",
+  "version": "1.3.2",
+  "lastUpdated": "2026-12-16",
   "url": "https://tx2.emo-changeling.xyz/",
   "languages": {
     "en": "https://tx2.emo-changeling.xyz/",
@@ -265,6 +265,11 @@
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-evan-thomas-studio-clapback-biphobia-nihilistic-4-u"
     },
     {
+      "slug": "tx2-fangs-for-nothing-tour-2027-us-christian-gates-pinknoise",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-fangs-for-nothing-tour-2027-us-christian-gates-pinknoise",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-fangs-for-nothing-tour-2027-us-christian-gates-pinknoise"
+    },
+    {
       "slug": "tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta"
@@ -280,9 +285,19 @@
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle"
     },
     {
+      "slug": "tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki"
+    },
+    {
       "slug": "tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club"
+    },
+    {
+      "slug": "tx2-nihilistic-4-u-distrokid-tx2-music-llc-studio-credits-36k",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-distrokid-tx2-music-llc-studio-credits-36k",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-distrokid-tx2-music-llc-studio-credits-36k"
     },
     {
       "slug": "tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters",
@@ -318,6 +333,11 @@
       "slug": "tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk"
+    },
+    {
+      "slug": "tx2-uk-tour-2027-nottingham-sold-out-scalpers-london-bristol",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-uk-tour-2027-nottingham-sold-out-scalpers-london-bristol",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-uk-tour-2027-nottingham-sold-out-scalpers-london-bristol"
     },
     {
       "slug": "tx2-us-tour-2027-leak-the-ring-vip-christian-gates-27-dates",
