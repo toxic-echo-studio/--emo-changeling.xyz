@@ -11,7 +11,7 @@ Fan Art Contributors: J0n, @kai_tx2, Lena, glam/ray_TX2.fan, Kit Colson
 
 /* SITE */
 Version: 1.3.2
-Last Updated: 2026-12-16
+Last Updated: 2026-12-18
 Languages: English (EN), Polish (PL)
 Architecture: Pure static HTML and CSS with lightweight lightbox.js and tours.js
 Privacy: No cookies, no sessionStorage, no third-party font CDNs

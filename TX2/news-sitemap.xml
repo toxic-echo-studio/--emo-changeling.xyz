@@ -2,25 +2,69 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://tx2.emo-changeling.xyz/news/tx2-fangs-for-nothing-tour-2027-us-christian-gates-pinknoise</loc>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-fangs-for-nothing-tour-2027-us-general-on-sale-goodboychurch-shazam-glitch</loc>
     <news:news>
       <news:publication>
         <news:name>TX2 Unofficial Fansite</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T12:00:00+00:00</news:publication_date>
-      <news:title>Leak Confirmed in 24 Hours! TX2 Officially Announces 30-Date "Fangs For Nothing Tour" Across the US with Chri$tian Gate$ &amp; PINKNOISE</news:title>
+      <news:publication_date>2026-12-18T12:00:00+00:00</news:publication_date>
+      <news:title>General On-Sale Opens Today for TX2's US "Fangs For Nothing Tour"! Inside the goodboychurch Presale Code, Exact Venue Prices &amp; Shazam's Hilarious Nashville Real Estate Glitch!</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-fangs-for-nothing-tour-2027-us-christian-gates-pinknoise</loc>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-fangs-for-nothing-tour-2027-us-general-on-sale-goodboychurch-shazam-glitch</loc>
     <news:news>
       <news:publication>
         <news:name>TX2 Unofficial Fansite</news:name>
         <news:language>pl</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T12:00:00+00:00</news:publication_date>
-      <news:title>Przeciek potwierdzony w 24 godziny! TX2 oficjalnie ogłasza 30-koncertową trasę „Fangs For Nothing Tour” po USA z Chri$tian Gate$ i PINKNOISE</news:title>
+      <news:publication_date>2026-12-18T12:00:00+00:00</news:publication_date>
+      <news:title>Dziś rusza otwarta sprzedaż na „Fangs For Nothing Tour” w USA! Znamy kod przedsprzedaży (goodboychurch), dokładne ceny, limity wieku i... wpadkę Shazama z biurem nieruchomości w Nashville!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-eu-uk-tour-2027-antwerp-false-sold-out-manchester-access-sold-out-paris</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T12:00:00+00:00</news:publication_date>
+      <news:title>EU &amp; UK Ticketing Traps! Antwerp's Kavka Zappa Is NOT Sold Out Despite False Scraper Alert, While Manchester Academy 2 Sells Out Its Accessible Area!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-eu-uk-tour-2027-antwerp-false-sold-out-manchester-access-sold-out-paris</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T12:00:00+00:00</news:publication_date>
+      <news:title>Pułapki biletowe w Europie i UK! Antwerpia (Kavka Zappa) WCALE nie jest wyprzedana mimo fałszywego alarmu, a Manchester Academy 2 wyprzedał całą strefę Accessible!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T12:00:00+00:00</news:publication_date>
+      <news:title>TX2 Nearing 800 MILLION YouTube Views! Viral "Nihilistic 4 U" Reaction Short (51K+ in a Day), Two Fresh Streams with Cam &amp; European Press Momentum</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T12:00:00+00:00</news:publication_date>
+      <news:title>TX2 o krok od 800 MILIONÓW wyświetleń na YouTube! Viralowa reakcja na „Nihilistic 4 U” (51K+ w dobę), dwa nowe streamy z Camem i podbój europejskich playlist</news:title>
     </news:news>
   </url>
 </urlset>

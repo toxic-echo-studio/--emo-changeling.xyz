@@ -3,14 +3,14 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
         <loc>https://tx2.emo-changeling.xyz/</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/pl/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/"/>
     </url>
 <url>
         <loc>https://tx2.emo-changeling.xyz/pl/</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/pl/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/"/>
@@ -31,14 +31,14 @@
     </url>
 <url>
         <loc>https://tx2.emo-changeling.xyz/wtf/drama-algorithms-tx2-phenomenon</loc>
-        <lastmod>2026-12-12</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/wtf/drama-algorithms-tx2-phenomenon"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/pl/wtf/drama-algorithms-tx2-phenomenon"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/wtf/drama-algorithms-tx2-phenomenon"/>
     </url>
 <url>
         <loc>https://tx2.emo-changeling.xyz/pl/wtf/drama-algorithms-tx2-phenomenon</loc>
-        <lastmod>2026-12-12</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/wtf/drama-algorithms-tx2-phenomenon"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/pl/wtf/drama-algorithms-tx2-phenomenon"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/wtf/drama-algorithms-tx2-phenomenon"/>
@@ -73,14 +73,14 @@
     </url>
 <url>
         <loc>https://tx2.emo-changeling.xyz/tours</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/tours"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/pl/tours"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/tours"/>
     </url>
 <url>
         <loc>https://tx2.emo-changeling.xyz/pl/tours</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/tours"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/pl/tours"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/tours"/>
@@ -171,18 +171,60 @@
     </url>
 <url>
         <loc>https://tx2.emo-changeling.xyz/news/</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/news/"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/news/pl/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/news/"/>
     </url>
 <url>
         <loc>https://tx2.emo-changeling.xyz/news/pl/</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/news/"/>
         <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/news/pl/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/news/"/>
     </url>
+<url>
+  <loc>https://tx2.emo-changeling.xyz/news/tx2-fangs-for-nothing-tour-2027-us-general-on-sale-goodboychurch-shazam-glitch</loc>
+  <lastmod>2026-12-18</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/news/tx2-fangs-for-nothing-tour-2027-us-general-on-sale-goodboychurch-shazam-glitch"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/news/pl/tx2-fangs-for-nothing-tour-2027-us-general-on-sale-goodboychurch-shazam-glitch"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/news/tx2-fangs-for-nothing-tour-2027-us-general-on-sale-goodboychurch-shazam-glitch"/>
+</url>
+<url>
+  <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-fangs-for-nothing-tour-2027-us-general-on-sale-goodboychurch-shazam-glitch</loc>
+  <lastmod>2026-12-18</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/news/tx2-fangs-for-nothing-tour-2027-us-general-on-sale-goodboychurch-shazam-glitch"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/news/pl/tx2-fangs-for-nothing-tour-2027-us-general-on-sale-goodboychurch-shazam-glitch"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/news/tx2-fangs-for-nothing-tour-2027-us-general-on-sale-goodboychurch-shazam-glitch"/>
+</url>
+<url>
+  <loc>https://tx2.emo-changeling.xyz/news/tx2-eu-uk-tour-2027-antwerp-false-sold-out-manchester-access-sold-out-paris</loc>
+  <lastmod>2026-12-18</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/news/tx2-eu-uk-tour-2027-antwerp-false-sold-out-manchester-access-sold-out-paris"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/news/pl/tx2-eu-uk-tour-2027-antwerp-false-sold-out-manchester-access-sold-out-paris"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/news/tx2-eu-uk-tour-2027-antwerp-false-sold-out-manchester-access-sold-out-paris"/>
+</url>
+<url>
+  <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-eu-uk-tour-2027-antwerp-false-sold-out-manchester-access-sold-out-paris</loc>
+  <lastmod>2026-12-18</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/news/tx2-eu-uk-tour-2027-antwerp-false-sold-out-manchester-access-sold-out-paris"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/news/pl/tx2-eu-uk-tour-2027-antwerp-false-sold-out-manchester-access-sold-out-paris"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/news/tx2-eu-uk-tour-2027-antwerp-false-sold-out-manchester-access-sold-out-paris"/>
+</url>
+<url>
+  <loc>https://tx2.emo-changeling.xyz/news/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press</loc>
+  <lastmod>2026-12-18</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/news/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/news/pl/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/news/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press"/>
+</url>
+<url>
+  <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press</loc>
+  <lastmod>2026-12-18</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://tx2.emo-changeling.xyz/news/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://tx2.emo-changeling.xyz/news/pl/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://tx2.emo-changeling.xyz/news/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press"/>
+</url>
 <url>
   <loc>https://tx2.emo-changeling.xyz/news/tx2-fangs-for-nothing-tour-2027-us-christian-gates-pinknoise</loc>
   <lastmod>2026-12-16</lastmod>
