@@ -1,7 +1,7 @@
 {
   "name": "TX2 Unofficial Fansite",
-  "version": "1.3.2",
-  "lastUpdated": "2026-12-18",
+  "version": "1.3.3",
+  "lastUpdated": "2026-12-20",
   "url": "https://tx2.emo-changeling.xyz/",
   "languages": {
     "en": "https://tx2.emo-changeling.xyz/",
@@ -285,9 +285,19 @@
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-fangs-for-nothing-tour-2027-us-general-on-sale-goodboychurch-shazam-glitch"
     },
     {
+      "slug": "tx2-fangs-for-nothing-tour-2027-us-post-on-sale-audit-detroit-philly-addons",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-fangs-for-nothing-tour-2027-us-post-on-sale-audit-detroit-philly-addons",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-fangs-for-nothing-tour-2027-us-post-on-sale-audit-detroit-philly-addons"
+    },
+    {
       "slug": "tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta"
+    },
+    {
+      "slug": "tx2-germany-ticketing-trap-prk-dreamhaus-sold-out-hamburg-gruenspan-relocation",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-germany-ticketing-trap-prk-dreamhaus-sold-out-hamburg-gruenspan-relocation",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-germany-ticketing-trap-prk-dreamhaus-sold-out-hamburg-gruenspan-relocation"
     },
     {
       "slug": "tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027",
@@ -303,6 +313,11 @@
       "slug": "tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki"
+    },
+    {
+      "slug": "tx2-nihilistic-4-u-67k-youtube-weekend-livestreams-japan-countdown-uk-audit",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-67k-youtube-weekend-livestreams-japan-countdown-uk-audit",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-67k-youtube-weekend-livestreams-japan-countdown-uk-audit"
     },
     {
       "slug": "tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club",
