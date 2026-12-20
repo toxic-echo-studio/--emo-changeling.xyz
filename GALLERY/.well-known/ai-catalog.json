@@ -2,8 +2,8 @@
   "specVersion": "1.0",
   "name": "The Reverse Emo Changeling Gallery",
   "description": "Official bilingual visual archive and 100% human-made art/photography gallery of The Reverse Emo Changeling (TREC), operated technically by Toxic Echo Studio.",
-  "version": "3.2.0",
-  "lastUpdated": "2026-11-20",
+  "version": "3.2.1",
+  "lastUpdated": "2026-12-20",
   "url": "https://gallery.emo-changeling.xyz/en/",
   "languages": [
     "en",
@@ -41,7 +41,7 @@
       "x_default_url": "https://gallery.emo-changeling.xyz/en/",
       "pl_title": "Galeria Sztuki i Fotografii | The Reverse Emo Changeling",
       "en_title": "Art & Photography Gallery | The Reverse Emo Changeling",
-      "lastModified": "2026-11-20"
+      "lastModified": "2026-12-20"
     },
     {
       "key": "aviary",
@@ -50,7 +50,7 @@
       "x_default_url": "https://gallery.emo-changeling.xyz/en/aviary/",
       "pl_title": "Aviary - Gołębie Arty | Galeria The Reverse Emo Changeling",
       "en_title": "Aviary - Pigeon Art Series | The Reverse Emo Changeling Gallery",
-      "lastModified": "2026-11-20"
+      "lastModified": "2026-12-20"
     },
     {
       "key": "photo",
@@ -59,7 +59,7 @@
       "x_default_url": "https://gallery.emo-changeling.xyz/en/photo/",
       "pl_title": "Photo - Galeria Zdjęć | The Reverse Emo Changeling",
       "en_title": "Photo - Photography Archive | The Reverse Emo Changeling Gallery",
-      "lastModified": "2026-11-20"
+      "lastModified": "2026-12-20"
     },
     {
       "key": "digiart",
@@ -68,7 +68,7 @@
       "x_default_url": "https://gallery.emo-changeling.xyz/en/digiart/",
       "pl_title": "Digiart - Grafika Cyfrowa | Galeria The Reverse Emo Changeling",
       "en_title": "Digiart - Digital Artwork | The Reverse Emo Changeling Gallery",
-      "lastModified": "2026-11-20"
+      "lastModified": "2026-12-20"
     },
     {
       "key": "other",
@@ -77,7 +77,7 @@
       "x_default_url": "https://gallery.emo-changeling.xyz/en/other/",
       "pl_title": "Monster Art - Grafiki Koncepcyjne | Galeria The Reverse Emo Changeling",
       "en_title": "Monster Art - Concept Graphics | The Reverse Emo Changeling Gallery",
-      "lastModified": "2026-11-20"
+      "lastModified": "2026-12-20"
     }
   ],
   "entries": [

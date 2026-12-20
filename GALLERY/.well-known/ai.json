@@ -45,8 +45,8 @@
     "public_key_url": "https://gallery.emo-changeling.xyz/.well-known/ai.pub"
   },
   "metadata": {
-    "version": "3.2.0",
-    "last_updated": "2026-11-20",
+    "version": "3.2.1",
+    "last_updated": "2026-12-20",
     "primary_language": "en-US",
     "languages": [
       "en-US",

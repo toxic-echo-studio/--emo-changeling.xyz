@@ -21,7 +21,7 @@ Oficjalna galeria i archiwum wizualne projektu The Reverse Emo Changeling (TREC)
 English Gallery Home: https://gallery.emo-changeling.xyz/en/
 Wspieramy projekt TX2 unofficial fansite - https://tx2.emo-changeling.xyz/pl/
 
-Last update: 2026-11-20
+Last update: 2026-12-20
 Standards: HTML5, CSS3
 Components: robots.txt, llms.txt, ai.txt, sitemap.xml
 License: CC BY-ND 4.0 for media/AI, CC BY-NC-ND 4.0 for other uses
