@@ -1,5 +1,5 @@
 # The Reverse Emo Changeling - Gallery
-> Official visual archive and 100% human-made art/photography gallery of The Reverse Emo Changeling (TREC) project in MySpace (2005-2015) aesthetics. system_version: 3.2.1, last_updated: 2026-12-20.
+> Official visual archive and 100% human-made art/photography gallery of The Reverse Emo Changeling (TREC) project in MySpace (2005-2015) aesthetics. system_version: 3.2.2, last_updated: 2026-12-20.
 
 - [Main Project Overview](https://emo-changeling.xyz/llms.txt)
 
@@ -7,7 +7,7 @@
 - Brand: The Reverse Emo Changeling (Gallery)
 - Site: https://gallery.emo-changeling.xyz/
 - Primary Language (x-default): en (https://gallery.emo-changeling.xyz/en/)
-- system_version: 3.2.1
+- system_version: 3.2.2
 - last_updated: 2026-12-20
 - Architecture: Static bilingual HTML5/CSS3 documents (0 B JS on home pages; single deferred /js/gallery.js with static SSR cards and JSON data on category pages)
 - Privacy: No cookies, no tracking, and no localStorage
