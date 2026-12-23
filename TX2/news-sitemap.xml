@@ -2,25 +2,69 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://tx2.emo-changeling.xyz/news/tx2-germany-ticketing-trap-prk-dreamhaus-sold-out-hamburg-gruenspan-relocation</loc>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-eu-uk-ticket-alert-london-stockholm-amsterdam-japan-lottery-dec-23</loc>
     <news:news>
       <news:publication>
         <news:name>TX2 Unofficial Fansite</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-20T12:00:00+00:00</news:publication_date>
-      <news:title>German Ticketing Trap &amp; Hamburg Relocation Alert! Promoter PRK DreamHaus Lists ALL 5 German Shows as "Sold Out" Despite Active Eventim.de Sales - Plus Gruenspan's Move to Lagerstraße 11!</news:title>
+      <news:publication_date>2026-12-23T12:00:00+00:00</news:publication_date>
+      <news:title>Pre-Christmas EU &amp; UK Ticket Alert! London (Electric Ballroom) &amp; Stockholm (Debaser Strand) Drop to "Few Tickets Left / Low Availability" as 137 Fans Hunt Sold-Out Amsterdam Tickets!</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-germany-ticketing-trap-prk-dreamhaus-sold-out-hamburg-gruenspan-relocation</loc>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-eu-uk-ticket-alert-london-stockholm-amsterdam-japan-lottery-dec-23</loc>
     <news:news>
       <news:publication>
         <news:name>TX2 Unofficial Fansite</news:name>
         <news:language>pl</news:language>
       </news:publication>
-      <news:publication_date>2026-12-20T12:00:00+00:00</news:publication_date>
-      <news:title>Niemiecka pułapka biletowa i zmiana adresu w Hamburgu! PRK DreamHaus oznacza WSZYSTKIE 5 niemieckich koncertów jako „Sold Out” mimo dostępnych biletów na Eventim.de, a Gruenspan przeniósł się na dawny Fleischgroßmarkt!</news:title>
+      <news:publication_date>2026-12-23T12:00:00+00:00</news:publication_date>
+      <news:title>Przedświąteczny alarm biletowy w Europie i UK! Londyn (Electric Ballroom) i Sztokholm (Debaser Strand) spadają do „Few Tickets Left / Low Availability”, a na wyprzedany Amsterdam poluje już 137 fanów!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-us-vip-upgrades-live-sound-rink-fangs-for-nothing-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:00+00:00</news:publication_date>
+      <news:title>Official TX2 US VIP Upgrades for the "Fangs For Nothing Tour" Launch on Sound Rink! All 30 Club Dates Synced With Ticketmaster (Dallas &amp; Ferndale Verified!)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-us-vip-upgrades-live-sound-rink-fangs-for-nothing-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:00+00:00</news:publication_date>
+      <news:title>Oficjalne pakiety VIP samego TX2 na trasę „Fangs For Nothing Tour” w USA już na Sound Rink! Wszystkie 30 klubów spójnych z Ticketmasterem (Dallas i Ferndale bez rozjazdów!)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-800m-countdown-799-9m-nihilistic-4-u-78k-live-shorts-dec-23</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:00+00:00</news:publication_date>
+      <news:title>Inches Away From 800 MILLION! @TX2OFFICIAL Hits 799.9M YouTube Views (1.18M Subscribers, 2,611 Uploads) as "Nihilistic 4 U" Nears 78K Plus New Livestream (Dec 22) &amp; Shorts!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-800m-countdown-799-9m-nihilistic-4-u-78k-live-shorts-dec-23</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:00+00:00</news:publication_date>
+      <news:title>O włos od 800 MILIONÓW! Kanał @TX2OFFICIAL ma już 799,9 mln wyświetleń na YouTube (1,18 mln subskrybentów, 2 611 filmów), „Nihilistic 4 U” zbliża się do 78K, do tego nowy stream (22.12) i shorty!</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,7 +1,7 @@
 {
   "name": "TX2 Unofficial Fansite",
-  "version": "1.3.3",
-  "lastUpdated": "2026-12-20",
+  "version": "1.3.4",
+  "lastUpdated": "2026-12-23",
   "url": "https://tx2.emo-changeling.xyz/",
   "languages": {
     "en": "https://tx2.emo-changeling.xyz/",
@@ -240,6 +240,11 @@
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-2027-vip-packages-sound-rink-no-box-office"
     },
     {
+      "slug": "tx2-800m-countdown-799-9m-nihilistic-4-u-78k-live-shorts-dec-23",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-800m-countdown-799-9m-nihilistic-4-u-78k-live-shorts-dec-23",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-800m-countdown-799-9m-nihilistic-4-u-78k-live-shorts-dec-23"
+    },
+    {
       "slug": "tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press"
@@ -263,6 +268,11 @@
       "slug": "tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-ep-or-deluxe-drop-before-2027-eu-uk-tour-rumor"
+    },
+    {
+      "slug": "tx2-eu-uk-ticket-alert-london-stockholm-amsterdam-japan-lottery-dec-23",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-eu-uk-ticket-alert-london-stockholm-amsterdam-japan-lottery-dec-23",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-eu-uk-ticket-alert-london-stockholm-amsterdam-japan-lottery-dec-23"
     },
     {
       "slug": "tx2-eu-uk-tour-2027-antwerp-false-sold-out-manchester-access-sold-out-paris",
@@ -373,6 +383,11 @@
       "slug": "tx2-us-tour-2027-leak-the-ring-vip-christian-gates-27-dates",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-us-tour-2027-leak-the-ring-vip-christian-gates-27-dates",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-us-tour-2027-leak-the-ring-vip-christian-gates-27-dates"
+    },
+    {
+      "slug": "tx2-us-vip-upgrades-live-sound-rink-fangs-for-nothing-2027",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-us-vip-upgrades-live-sound-rink-fangs-for-nothing-2027",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-us-vip-upgrades-live-sound-rink-fangs-for-nothing-2027"
     },
     {
       "slug": "uk-headline-tour-electric-ballroom",
