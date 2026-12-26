@@ -1,11 +1,11 @@
 # TX2 Unofficial Fansite
 
-> Independent, non-commercial bilingual fan site for the TX2 Pigeonification Ritual campaign and band archive. Version 1.3.4, Last Updated 2026-12-23.
+> Independent, non-commercial bilingual fan site for the TX2 Pigeonification Ritual campaign and band archive. Version 1.3.5, Last Updated 2026-12-26.
 
 ## Technical Overview
 - Brand: TX2 Unofficial Fansite
-- Version: 1.3.4
-- Last Updated: 2026-12-23
+- Version: 1.3.5
+- Last Updated: 2026-12-26
 - Architecture: Separate static HTML documents for English and Polish (/pl/... and /news/pl/)
 - Fonts: Self-hosted Inter WOFF2 fonts (inter-latin.woff2 and inter-latin-ext.woff2)
 - UI & Scripts: Pure HTML and CSS UI plus lightweight lightbox.js and tours.js
@@ -72,6 +72,7 @@
 - https://tx2.emo-changeling.xyz/news/shiprocked-tiktok-vs-radio-veterans
 - https://tx2.emo-changeling.xyz/news/tx2-2027-tour-ticketing-report-vip-status
 - https://tx2.emo-changeling.xyz/news/tx2-2027-vip-packages-sound-rink-no-box-office
+- https://tx2.emo-changeling.xyz/news/tx2-800-million-youtube-views-nihilistic-4-u-85k-spotify-top-10-dec-26
 - https://tx2.emo-changeling.xyz/news/tx2-800m-countdown-799-9m-nihilistic-4-u-78k-live-shorts-dec-23
 - https://tx2.emo-changeling.xyz/news/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press
 - https://tx2.emo-changeling.xyz/news/tx2-bailey-spinn-silent-anymore-live-2027-tour-rumor
@@ -88,7 +89,9 @@
 - https://tx2.emo-changeling.xyz/news/tx2-germany-ticketing-trap-prk-dreamhaus-sold-out-hamburg-gruenspan-relocation
 - https://tx2.emo-changeling.xyz/news/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027
 - https://tx2.emo-changeling.xyz/news/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle
+- https://tx2.emo-changeling.xyz/news/tx2-helsinki-cancelled-finland-dropped-trollhattan-sweden-feb-12-2027
 - https://tx2.emo-changeling.xyz/news/tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki
+- https://tx2.emo-changeling.xyz/news/tx2-japan-tour-2027-eplus-round-3-new-year-lottery-dec-26-jan-5
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-67k-youtube-weekend-livestreams-japan-countdown-uk-audit
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-distrokid-tx2-music-llc-studio-credits-36k
@@ -96,6 +99,7 @@
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-live-debut-pigeons-lyrics-hopeless-records
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-single-december-10-2026
 - https://tx2.emo-changeling.xyz/news/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown
+- https://tx2.emo-changeling.xyz/news/tx2-shiprocked-2027-i-prevail-replaces-papa-roach-waitlist-countdown
 - https://tx2.emo-changeling.xyz/news/tx2-sweden-herald-hyperonline-emo-stockholm-debaser-strand-13-plus
 - https://tx2.emo-changeling.xyz/news/tx2-tour-2027-europe-ticket-prices-berlin-warsaw-amsterdam
 - https://tx2.emo-changeling.xyz/news/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk
@@ -130,6 +134,7 @@
 - https://tx2.emo-changeling.xyz/news/pl/shiprocked-tiktok-vs-radio-veterans
 - https://tx2.emo-changeling.xyz/news/pl/tx2-2027-tour-ticketing-report-vip-status
 - https://tx2.emo-changeling.xyz/news/pl/tx2-2027-vip-packages-sound-rink-no-box-office
+- https://tx2.emo-changeling.xyz/news/pl/tx2-800-million-youtube-views-nihilistic-4-u-85k-spotify-top-10-dec-26
 - https://tx2.emo-changeling.xyz/news/pl/tx2-800m-countdown-799-9m-nihilistic-4-u-78k-live-shorts-dec-23
 - https://tx2.emo-changeling.xyz/news/pl/tx2-800m-youtube-views-nihilistic-4-u-short-cam-streams-europe-press
 - https://tx2.emo-changeling.xyz/news/pl/tx2-bailey-spinn-silent-anymore-live-2027-tour-rumor
@@ -146,7 +151,9 @@
 - https://tx2.emo-changeling.xyz/news/pl/tx2-germany-ticketing-trap-prk-dreamhaus-sold-out-hamburg-gruenspan-relocation
 - https://tx2.emo-changeling.xyz/news/pl/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027
 - https://tx2.emo-changeling.xyz/news/pl/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle
+- https://tx2.emo-changeling.xyz/news/pl/tx2-helsinki-cancelled-finland-dropped-trollhattan-sweden-feb-12-2027
 - https://tx2.emo-changeling.xyz/news/pl/tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki
+- https://tx2.emo-changeling.xyz/news/pl/tx2-japan-tour-2027-eplus-round-3-new-year-lottery-dec-26-jan-5
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-67k-youtube-weekend-livestreams-japan-countdown-uk-audit
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-distrokid-tx2-music-llc-studio-credits-36k
@@ -154,6 +161,7 @@
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-live-debut-pigeons-lyrics-hopeless-records
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-single-december-10-2026
 - https://tx2.emo-changeling.xyz/news/pl/tx2-not-broken-enough-tour-wrap-2027-warsaw-countdown
+- https://tx2.emo-changeling.xyz/news/pl/tx2-shiprocked-2027-i-prevail-replaces-papa-roach-waitlist-countdown
 - https://tx2.emo-changeling.xyz/news/pl/tx2-sweden-herald-hyperonline-emo-stockholm-debaser-strand-13-plus
 - https://tx2.emo-changeling.xyz/news/pl/tx2-tour-2027-europe-ticket-prices-berlin-warsaw-amsterdam
 - https://tx2.emo-changeling.xyz/news/pl/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk
