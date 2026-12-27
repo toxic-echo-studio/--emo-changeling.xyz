@@ -1,14 +1,14 @@
 # The Reverse Emo Changeling
 
-> Multimodal, non-commercial socio-artistic project in MySpace (2005-2015) aesthetics combining emo, scene, human-made digital art, video production, and social activism. system_version: 3.3.0, last_updated: 2026-11-20.
+> Multimodal, non-commercial socio-artistic project in MySpace (2005-2015) aesthetics combining emo, scene, human-made digital art, video production, and social activism. system_version: 3.4.0, last_updated: 2026-12-27.
 
 - [Full Documentation](https://emo-changeling.xyz/llms-full.txt)
 
 ## Technical Overview
 - Brand: The Reverse Emo Changeling
 - Site: https://emo-changeling.xyz/
-- system_version: 3.3.0
-- last_updated: 2026-11-20
+- system_version: 3.4.0
+- last_updated: 2026-12-27
 - Architecture: Static bilingual HTML5/CSS3 documents for Polish and English
 - Scripts: None (0 B JavaScript on public main pages)
 - Privacy: No cookies, no tracking, and no localStorage
@@ -23,6 +23,8 @@
 - English Home: https://emo-changeling.xyz/en/
 - Polish About Us: https://emo-changeling.xyz/pl/main-o-nas/
 - English About Us: https://emo-changeling.xyz/en/main-about/
+- Polish Mediapack / Press Kit: https://emo-changeling.xyz/pl/mediapack/
+- English Mediapack / Press Kit: https://emo-changeling.xyz/en/mediapack/
 
 ## Entity Structure
 

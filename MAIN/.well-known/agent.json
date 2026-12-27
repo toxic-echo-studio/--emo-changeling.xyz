@@ -30,7 +30,9 @@
       "/",
       "/en/",
       "/pl/main-o-nas/",
-      "/en/main-about/"
+      "/en/main-about/",
+      "/pl/mediapack/",
+      "/en/mediapack/"
     ]
   },
   "provenance": {
@@ -39,8 +41,8 @@
     "public_key_url": "https://emo-changeling.xyz/.well-known/ai.pub"
   },
   "metadata": {
-    "version": "3.3.0",
-    "last_updated": "2026-11-20",
+    "version": "3.4.0",
+    "last_updated": "2026-12-27",
     "languages": [
       "pl-PL",
       "en-US"

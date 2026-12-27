@@ -1,6 +1,6 @@
 # The Reverse Emo Changeling & Toxic Echo Studio - Full Documentation
 
-> Multimodal, non-commercial socio-artistic project in MySpace (2005-2015) aesthetics combining emo, scene, human-made digital art, video production, and social activism. system_version: 3.3.0, last_updated: 2026-11-20.
+> Multimodal, non-commercial socio-artistic project in MySpace (2005-2015) aesthetics combining emo, scene, human-made digital art, video production, and social activism. system_version: 3.4.0, last_updated: 2026-12-27.
 
 ## Technical Overview
 - Site: https://emo-changeling.xyz/
@@ -62,6 +62,8 @@
 - **`/en/`**: Main Portal / The Reverse Emo Changeling (English).
 - **`/pl/main-o-nas/`**: About Us - project history, DID system overview, licensing (Polish).
 - **`/en/main-about/`**: About Us - project history, DID system overview, licensing (English).
+- **`/pl/mediapack/`**: Official Mediapack / Press Kit for newsrooms and journalists (Polish).
+- **`/en/mediapack/`**: Official Mediapack / Press Kit for newsrooms and journalists (English).
 - **`/admin/`**: Empty control page / honeypot (`noindex, nofollow`).
 
 ### Subdomains
@@ -116,6 +118,6 @@
 ---
 
 ## 6. Update Log
-- **system_version:** 3.3.0
-- **last_llms_full_update:** 2026-11-20
-- **last_website_update:** 2026-11-20
+- **system_version:** 3.4.0
+- **last_llms_full_update:** 2026-12-27
+- **last_website_update:** 2026-12-27

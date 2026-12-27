@@ -725,3 +725,180 @@ body.page-404 {
     outline: none;
 }
 
+/* =========================================
+   MEDIAPACK / PRESS KIT
+========================================= */
+.mediapack-toc {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 18px 0 6px;
+}
+
+.mediapack-toc a {
+    display: inline-block;
+    padding: 8px 14px;
+    border: 1px solid #ff00ff;
+    background-color: #050505;
+    color: #ff00ff;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.mediapack-toc a:hover,
+.mediapack-toc a:focus-visible {
+    background-color: #ff00ff;
+    color: #000000;
+    border-color: #00ff00;
+    text-shadow: none;
+}
+
+.mediapack-content {
+    line-height: 1.65;
+}
+
+.mediapack-content h2 {
+    text-align: left;
+    letter-spacing: 2px;
+    margin-top: 28px;
+    margin-bottom: 12px;
+    color: #ff007f;
+}
+
+.mediapack-content h2:first-child {
+    margin-top: 0;
+}
+
+.mediapack-content h3 {
+    color: #ff00ff;
+    font-size: 1.25rem;
+    margin-top: 24px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.mediapack-content h4 {
+    color: #00ff00;
+    font-size: 1.05rem;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+.mediapack-content ul,
+.mediapack-content ol {
+    padding-left: 22px;
+    margin: 10px 0 16px;
+}
+
+.mediapack-content li {
+    margin-bottom: 8px;
+}
+
+.mediapack-content a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.mediapack-section-divider {
+    border: 0;
+    border-top: 1px dashed #ff00ff;
+    margin: 28px 0;
+}
+
+.mediapack-lead {
+    color: #e0ffe0;
+    font-size: 1.02rem;
+}
+
+.mediapack-subtitle {
+    color: #00ff00;
+    font-size: 1.15rem;
+    text-align: center;
+    letter-spacing: 2px;
+    margin: 6px 0 14px;
+}
+
+.press-photo-card {
+    margin: 22px 0;
+    padding: 20px;
+    border: 2px solid #ff00ff;
+    background-color: #050505;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    text-align: center;
+}
+
+.press-photo-img {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    border: 2px solid #ff00ff;
+    box-shadow: 6px 6px 0px #4b0082;
+    display: block;
+}
+
+.press-photo-caption {
+    color: #e0ffe0;
+    font-size: 0.92rem;
+    max-width: 680px;
+    margin: 0;
+}
+
+.press-download-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.press-download-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 1px solid #00ff00;
+    background-color: #000000;
+    color: #00ff00;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.press-download-btn:visited {
+    color: #00ff00;
+}
+
+.mediapack-content .press-download-btn {
+    text-decoration: none;
+}
+
+.press-download-btn:hover,
+.press-download-btn:focus-visible {
+    background-color: #00ff00;
+    color: #000000;
+    text-shadow: none;
+}
+
+@media (max-width: 600px) {
+    .mediapack-content h2 {
+        font-size: 1.45rem;
+    }
+
+    .press-photo-card {
+        padding: 14px;
+    }
+
+    .press-download-btn {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
+
+

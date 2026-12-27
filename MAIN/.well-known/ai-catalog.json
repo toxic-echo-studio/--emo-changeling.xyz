@@ -2,8 +2,8 @@
   "specVersion": "1.0",
   "name": "The Reverse Emo Changeling",
   "description": "Multimodal bilingual socio-artistic project (PL/EN) in MySpace (2005-2015) aesthetics, operated technically by Toxic Echo Studio.",
-  "version": "3.3.0",
-  "lastUpdated": "2026-11-20",
+  "version": "3.4.0",
+  "lastUpdated": "2026-12-27",
   "url": "https://emo-changeling.xyz/",
   "languages": [
     "pl",
@@ -45,6 +45,14 @@
       "pl_title": "O nas | The Reverse Emo Changeling",
       "en_title": "About Us | The Reverse Emo Changeling",
       "lastModified": "2026-11-20"
+    },
+    {
+      "key": "mediapack",
+      "pl_url": "https://emo-changeling.xyz/pl/mediapack/",
+      "en_url": "https://emo-changeling.xyz/en/mediapack/",
+      "pl_title": "Mediapack / Press Kit | The Reverse Emo Changeling",
+      "en_title": "Mediapack / Press Kit | The Reverse Emo Changeling",
+      "lastModified": "2026-12-27"
     }
   ],
   "entries": [
