@@ -1,11 +1,11 @@
 # TX2 Unofficial Fansite
 
-> Independent, non-commercial bilingual fan site for the TX2 Pigeonification Ritual campaign and band archive. Version 1.3.5, Last Updated 2026-12-26.
+> Independent, non-commercial bilingual fan site for the TX2 Pigeonification Ritual campaign and band archive. Version 1.3.6, Last Updated 2026-12-30.
 
 ## Technical Overview
 - Brand: TX2 Unofficial Fansite
-- Version: 1.3.5
-- Last Updated: 2026-12-26
+- Version: 1.3.6
+- Last Updated: 2026-12-30
 - Architecture: Separate static HTML documents for English and Polish (/pl/... and /news/pl/)
 - Fonts: Self-hosted Inter WOFF2 fonts (inter-latin.woff2 and inter-latin-ext.woff2)
 - UI & Scripts: Pure HTML and CSS UI plus lightweight lightbox.js and tours.js
@@ -92,7 +92,9 @@
 - https://tx2.emo-changeling.xyz/news/tx2-helsinki-cancelled-finland-dropped-trollhattan-sweden-feb-12-2027
 - https://tx2.emo-changeling.xyz/news/tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki
 - https://tx2.emo-changeling.xyz/news/tx2-japan-tour-2027-eplus-round-3-new-year-lottery-dec-26-jan-5
+- https://tx2.emo-changeling.xyz/news/tx2-new-years-eve-ticketing-audit-2026-2027-bandsintown-deadlines-glitches
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-67k-youtube-weekend-livestreams-japan-countdown-uk-audit
+- https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-94k-youtube-93k-ytm-witch-hunt-406k-karaoke-dec-30
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-distrokid-tx2-music-llc-studio-credits-36k
 - https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters
@@ -103,6 +105,7 @@
 - https://tx2.emo-changeling.xyz/news/tx2-sweden-herald-hyperonline-emo-stockholm-debaser-strand-13-plus
 - https://tx2.emo-changeling.xyz/news/tx2-tour-2027-europe-ticket-prices-berlin-warsaw-amsterdam
 - https://tx2.emo-changeling.xyz/news/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk
+- https://tx2.emo-changeling.xyz/news/tx2-trollhattan-tickets-250-sek-first-official-eu-2027-timetable-dec-30
 - https://tx2.emo-changeling.xyz/news/tx2-uk-tour-2027-nottingham-sold-out-scalpers-london-bristol
 - https://tx2.emo-changeling.xyz/news/tx2-us-tour-2027-leak-the-ring-vip-christian-gates-27-dates
 - https://tx2.emo-changeling.xyz/news/tx2-us-vip-upgrades-live-sound-rink-fangs-for-nothing-2027
@@ -154,7 +157,9 @@
 - https://tx2.emo-changeling.xyz/news/pl/tx2-helsinki-cancelled-finland-dropped-trollhattan-sweden-feb-12-2027
 - https://tx2.emo-changeling.xyz/news/pl/tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki
 - https://tx2.emo-changeling.xyz/news/pl/tx2-japan-tour-2027-eplus-round-3-new-year-lottery-dec-26-jan-5
+- https://tx2.emo-changeling.xyz/news/pl/tx2-new-years-eve-ticketing-audit-2026-2027-bandsintown-deadlines-glitches
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-67k-youtube-weekend-livestreams-japan-countdown-uk-audit
+- https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-94k-youtube-93k-ytm-witch-hunt-406k-karaoke-dec-30
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-credits-joey-barba-timothy-evan-thomas-cifra-club
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-distrokid-tx2-music-llc-studio-credits-36k
 - https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-girlfriend-reveal-bailey-spinn-kerrang-evan-peters
@@ -165,6 +170,7 @@
 - https://tx2.emo-changeling.xyz/news/pl/tx2-sweden-herald-hyperonline-emo-stockholm-debaser-strand-13-plus
 - https://tx2.emo-changeling.xyz/news/pl/tx2-tour-2027-europe-ticket-prices-berlin-warsaw-amsterdam
 - https://tx2.emo-changeling.xyz/news/pl/tx2-tour-2027-venue-rules-a4-bags-id-warsaw-uk
+- https://tx2.emo-changeling.xyz/news/pl/tx2-trollhattan-tickets-250-sek-first-official-eu-2027-timetable-dec-30
 - https://tx2.emo-changeling.xyz/news/pl/tx2-uk-tour-2027-nottingham-sold-out-scalpers-london-bristol
 - https://tx2.emo-changeling.xyz/news/pl/tx2-us-tour-2027-leak-the-ring-vip-christian-gates-27-dates
 - https://tx2.emo-changeling.xyz/news/pl/tx2-us-vip-upgrades-live-sound-rink-fangs-for-nothing-2027

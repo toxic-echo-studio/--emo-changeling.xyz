@@ -2,25 +2,69 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://tx2.emo-changeling.xyz/news/tx2-helsinki-cancelled-finland-dropped-trollhattan-sweden-feb-12-2027</loc>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-trollhattan-tickets-250-sek-first-official-eu-2027-timetable-dec-30</loc>
     <news:news>
       <news:publication>
         <news:name>TX2 Unofficial Fansite</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26T12:00:00+00:00</news:publication_date>
-      <news:title>Official: Helsinki (Feb 13 - Korjaamo) Cancelled Too! Entire Finland Leg Dropped From EU 2027 Tour as Sweden's Trollhättan (Feb 12 - Backstage Rockbar) Takes Over</news:title>
+      <news:publication_date>2026-12-30T12:00:00+00:00</news:publication_date>
+      <news:title>Cheapest Ticket on the Entire EU 2027 Tour &amp; FIRST Official Timetable! Trollhättan (Feb 12 - Backstage Rockbar) Goes On Sale via Billetto (From 250 SEK / ~€22) With Exact Stage Times: Bailey Spinn (20:00) &amp; TX2 (21:00)!</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-helsinki-cancelled-finland-dropped-trollhattan-sweden-feb-12-2027</loc>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-trollhattan-tickets-250-sek-first-official-eu-2027-timetable-dec-30</loc>
     <news:news>
       <news:publication>
         <news:name>TX2 Unofficial Fansite</news:name>
         <news:language>pl</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26T12:00:00+00:00</news:publication_date>
-      <news:title>Oficjalnie: Helsinki (13.02 - Korjaamo) również ODWOŁANE! Cała Finlandia wypada z trasy EU 2027, a jej miejsce na północy zajmuje szwedzkie Trollhättan (12.02 - Backstage Rockbar)</news:title>
+      <news:publication_date>2026-12-30T12:00:00+00:00</news:publication_date>
+      <news:title>Najtańszy bilet na całej trasie EU 2027 i PIERWSZY oficjalny timetable! Ruszyła sprzedaż na Trollhättan (12.02 - Backstage Rockbar, od 250 SEK / ~95 PLN), znamy godziny wyjścia Bailey Spinn (20:00) i TX2 (21:00)!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-new-years-eve-ticketing-audit-2026-2027-bandsintown-deadlines-glitches</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00+00:00</news:publication_date>
+      <news:title>New Year's Eve Ticketing Audit 2026/2027: Bandsintown Completes Finland-Free Sync, 5-6 Days Left for ShipRocked Waitlist &amp; Japan Lottery, Plus 4 Fresh Listing Blunders (Atlanta Purgatory vs Hell &amp; Stockholm's Baily Spinn!)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-new-years-eve-ticketing-audit-2026-2027-bandsintown-deadlines-glitches</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00+00:00</news:publication_date>
+      <news:title>Sylwestrowy raport z systemów biletowych 2026/2027: Oficjalna synchronizacja Bandsintown (bez Finlandii!), 5-6 dni do końca zapisów na ShipRocked i Japonię oraz 4 nowe błędy w kasach (Atlanta Purgatory vs Hell, Baily Spinn w Sztokholmie!)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/tx2-nihilistic-4-u-94k-youtube-93k-ytm-witch-hunt-406k-karaoke-dec-30</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00+00:00</news:publication_date>
+      <news:title>"Nihilistic 4 U" Races Toward 100,000 Plays for New Year's Eve (94.2K+ on YouTube, 93K on YTM!) as @TX2OFFICIAL Hits 801.81M Views, "Witch Hunt" Passes 406K &amp; First Fan Karaoke Tracks Drop!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tx2.emo-changeling.xyz/news/pl/tx2-nihilistic-4-u-94k-youtube-93k-ytm-witch-hunt-406k-karaoke-dec-30</loc>
+    <news:news>
+      <news:publication>
+        <news:name>TX2 Unofficial Fansite</news:name>
+        <news:language>pl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00+00:00</news:publication_date>
+      <news:title>„Nihilistic 4 U” pędzi po 100 000 odtworzeń na Sylwestra (94,2K+ na YouTube, 93K na YTM!), @TX2OFFICIAL przebija 801,81 mln wyświetleń, „Witch Hunt” mija 406K i lądują pierwsze wersje karaoke!</news:title>
     </news:news>
   </url>
 </urlset>
