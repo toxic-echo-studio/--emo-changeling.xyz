@@ -1,11 +1,11 @@
 # TX2 Unofficial Fansite
 
-> Independent, non-commercial bilingual fan site for the TX2 Pigeonification Ritual campaign and band archive. Version 1.3.6, Last Updated 2026-12-30.
+> Independent, non-commercial bilingual fan site for the TX2 Pigeonification Ritual campaign and band archive. Version 1.3.7, Last Updated 2026-12-31.
 
 ## Technical Overview
 - Brand: TX2 Unofficial Fansite
-- Version: 1.3.6
-- Last Updated: 2026-12-30
+- Version: 1.3.7
+- Last Updated: 2026-12-31
 - Architecture: Separate static HTML documents for English and Polish (/pl/... and /news/pl/)
 - Fonts: Self-hosted Inter WOFF2 fonts (inter-latin.woff2 and inter-latin-ext.woff2)
 - UI & Scripts: Pure HTML and CSS UI plus lightweight lightbox.js and tours.js
@@ -88,6 +88,7 @@
 - https://tx2.emo-changeling.xyz/news/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta
 - https://tx2.emo-changeling.xyz/news/tx2-germany-ticketing-trap-prk-dreamhaus-sold-out-hamburg-gruenspan-relocation
 - https://tx2.emo-changeling.xyz/news/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027
+- https://tx2.emo-changeling.xyz/news/tx2-happy-2027-new-year-wishes-eu-tour-pigeon-ritual
 - https://tx2.emo-changeling.xyz/news/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle
 - https://tx2.emo-changeling.xyz/news/tx2-helsinki-cancelled-finland-dropped-trollhattan-sweden-feb-12-2027
 - https://tx2.emo-changeling.xyz/news/tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki
@@ -153,6 +154,7 @@
 - https://tx2.emo-changeling.xyz/news/pl/tx2-first-japan-tour-2027-tokyo-kawasaki-club-citta
 - https://tx2.emo-changeling.xyz/news/pl/tx2-germany-ticketing-trap-prk-dreamhaus-sold-out-hamburg-gruenspan-relocation
 - https://tx2.emo-changeling.xyz/news/pl/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027
+- https://tx2.emo-changeling.xyz/news/pl/tx2-happy-2027-new-year-wishes-eu-tour-pigeon-ritual
 - https://tx2.emo-changeling.xyz/news/pl/tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle
 - https://tx2.emo-changeling.xyz/news/pl/tx2-helsinki-cancelled-finland-dropped-trollhattan-sweden-feb-12-2027
 - https://tx2.emo-changeling.xyz/news/pl/tx2-japan-tour-2027-eplus-round-2-lottery-tokyo-kawasaki

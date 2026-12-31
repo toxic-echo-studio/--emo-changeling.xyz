@@ -1,7 +1,7 @@
 {
   "name": "TX2 Unofficial Fansite",
-  "version": "1.3.6",
-  "lastUpdated": "2026-12-30",
+  "version": "1.3.7",
+  "lastUpdated": "2026-12-31",
   "url": "https://tx2.emo-changeling.xyz/",
   "languages": {
     "en": "https://tx2.emo-changeling.xyz/",
@@ -318,6 +318,11 @@
       "slug": "tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027",
       "en_url": "https://tx2.emo-changeling.xyz/news/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027",
       "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-glasgow-venue-upgrade-cathouse-to-slay-march-2027"
+    },
+    {
+      "slug": "tx2-happy-2027-new-year-wishes-eu-tour-pigeon-ritual",
+      "en_url": "https://tx2.emo-changeling.xyz/news/tx2-happy-2027-new-year-wishes-eu-tour-pigeon-ritual",
+      "pl_url": "https://tx2.emo-changeling.xyz/news/pl/tx2-happy-2027-new-year-wishes-eu-tour-pigeon-ritual"
     },
     {
       "slug": "tx2-headline-setlist-70-minutes-cologne-mtc-tx2-music-llc-puzzle",
